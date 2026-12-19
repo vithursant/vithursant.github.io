@@ -171,7 +171,13 @@ Articles you wrote for another site go in `src/data/elsewhere.yaml` (`date`, `ti
 
 ## Change the design
 
-Colours, fonts and spacing are CSS variables at the top of `src/styles/global.css`. Light and dark themes are the two blocks of `--bg`, `--fg`, `--muted`, `--line` and `--surface` values. The site uses three typefaces, all self-hosted: Newsreader (headings and articles), Geist (interface text) and Geist Mono (labels and dates).
+The design follows the Swiss (International Typographic) style: one neo-grotesque typeface, a 12-column grid, an 8px spacing scale and greys only. All of it is set by CSS variables at the top of `src/styles/global.css`:
+
+- **Type:** Geist for everything and Geist Mono for dates, venues and labels, both self-hosted. The size scale is `--text-xs` to `--text-3xl`.
+- **Grid:** 12 columns. Section labels take columns 1–3 and content takes columns 4–12 on every page (`.band`, `.page-head`, `.hero`).
+- **Spacing:** `--s-1` to `--s-9`, in steps of 8px with a 4px half step.
+- **Colour:** `--bg`, `--fg`, `--muted`, `--meta`, `--line` and `--hover`, defined once for light and once for dark.
+- **Motion:** `--fast` and `--slow` set every transition; reduced-motion preferences turn them off.
 
 ## Deploy
 

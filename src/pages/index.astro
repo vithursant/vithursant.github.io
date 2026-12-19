@@ -11,6 +11,19 @@ const areas = await inFileOrder('research');
 const milestones = await inFileOrder('milestones');
 const posts = (await getPosts()).slice(0, 4);
 
+// Compact career summary: the latest role at each main organisation.
+const year = (text?: string) => text?.match(/\d{4}/)?.[0] ?? '';
+const orgs = await inFileOrder('experience');
+const career = ['exstill', 'cerebras', 'uber-ai', 'tesla']
+  .map((id) => orgs.find((o) => o.id === id))
+  .filter((o) => o !== undefined)
+  .map((o) => {
+    const roles = o.data.roles;
+    const from = year(roles[roles.length - 1].start);
+    const to = o.data.current ? 'Present' : year(roles[0].end);
+    return { title: roles[0].title, org: o.data.org, years: from === to ? from : `${from} – ${to}` };
+  });
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
@@ -29,9 +42,18 @@ const jsonLd = {
 <Base jsonLd={jsonLd}>
   <div class="wrap">
     <section class="hero" aria-labelledby="name">
-      <div>
+      <header class="hero-head">
         <p class="label">{SITE.role}</p>
-        <h1 id="name">{SITE.name}</h1>
+        <h1 id="name">{SITE.displayName}</h1>
+      </header>
+      <figure class="portrait">
+        <picture>
+          <source srcset="/images/jordi.webp" type="image/webp" />
+          <img src="/images/jordi.png" alt="Portrait of Vithursan Thangarasa" width="330" height="548" fetchpriority="high" />
+        </picture>
+        <figcaption class="meta">{SITE.location}</figcaption>
+      </figure>
+      <div class="hero-text">
         <p class="lede">
           I work on making AI inference efficient by designing the model, the system and the silicon together.
         </p>
@@ -46,20 +68,13 @@ const jsonLd = {
           <p>
             My research covers efficient inference for large language and multimodal models, model compression and
             ML–hardware co-design. I started out in continual learning, at the University of Guelph and the Vector
-            Institute with Graham Taylor.
+            Institute with <a href="https://www.gwtaylor.ca/" rel="noopener">Dr. Graham Taylor</a>.
           </p>
         </div>
         <ul class="inline-links" aria-label="Profiles">
           {SOCIAL.map((s) => <li><a href={s.href} rel={s.href.startsWith('http') ? 'me noopener' : undefined}>{s.label}</a></li>)}
         </ul>
       </div>
-      <figure class="portrait">
-        <picture>
-          <source srcset="/images/jordi.webp" type="image/webp" />
-          <img src="/images/jordi.png" alt="Portrait of Vithursan Thangarasa" width="330" height="548" fetchpriority="high" />
-        </picture>
-        <figcaption class="meta">{SITE.location}</figcaption>
-      </figure>
     </section>
 
     <section class="band now" aria-labelledby="now">
@@ -69,7 +84,7 @@ const jsonLd = {
           At Exstill we treat the chip and the model as one design problem. Much of modern AI runs one token at a
           time, and today each token costs hundreds of times the arithmetic it needs.
         </p>
-        <p class="muted" style="max-width: 42rem">
+        <p class="muted">
           I lead the AI side as chief AI architect. Our first result is a co-processor for the small models that
           work around frontier AI. The approach and measurements are in our technical report.
         </p>
@@ -98,6 +113,26 @@ const jsonLd = {
           {selected.map((pub) => <PubItem pub={pub} people={people} compact idPrefix="sel-" />)}
         </ul>
         <a class="more" href="/publications/">All {publications.length} publications</a>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="experience">
+      <h2 class="label" id="experience">Experience</h2>
+      <div class="band-body">
+        <ul class="rows">
+          {
+            career.map((c) => (
+              <li>
+                <span class="meta">{c.years}</span>
+                <div>
+                  <p class="row-title">{c.title}</p>
+                  <p class="row-sub">{c.org}</p>
+                </div>
+              </li>
+            ))
+          }
+        </ul>
+        <a class="more" href="/experience/">Full experience and education</a>
       </div>
     </section>
 
@@ -140,7 +175,7 @@ const jsonLd = {
     <section class="band" aria-labelledby="elsewhere">
       <h2 class="label" id="elsewhere">Elsewhere</h2>
       <div class="band-body">
-        <p style="max-width: 42rem">
+        <p class="muted" style="max-width: var(--measure)">
           I am originally from Toronto and now live in the San Francisco Bay Area. Away from work I play basketball,
           lift, and draw landscapes, buildings and cars in pencil.
         </p>

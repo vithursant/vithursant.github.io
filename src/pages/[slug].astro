@@ -36,8 +36,8 @@ const jsonLd = {
 <Base title={post.data.title} description={post.data.description} type="article" section="/writing/" jsonLd={jsonLd}>
   <meta slot="head" property="article:published_time" content={iso} />
   <article class="wrap">
-    <header class="post-head">
-      <p class="meta">
+    <header class="page-head post-head">
+      <p class="label">
         <a href="/writing/">Writing</a>{' · '}
         <time datetime={iso.slice(0, 10)}>{formatDate(post.data.pubDate)}</time>{' · '}
         {remarkPluginFrontmatter.minutesRead} min read

@@ -2,6 +2,9 @@
 
 export const SITE = {
   name: 'Vithursan Thangarasa',
+  // Shown in the home page heading and browser title. `name` stays the formal
+  // name used on papers, which is what gets emphasized in author lists.
+  displayName: 'Vithursan “Vithu” Thangarasa',
   role: 'Co-founder and Chief AI Architect, Exstill',
   title: 'Vithursan Thangarasa',
   tagline: 'AI researcher and co-founder of Exstill',

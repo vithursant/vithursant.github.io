@@ -44,6 +44,11 @@ const isCurrent = (href: string) => (section ? href === section : path.startsWit
       var current =
         root.dataset.theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       var next = current === 'dark' ? 'light' : 'dark';
+      // Fade colours for a moment instead of snapping.
+      root.classList.add('theme-transition');
+      setTimeout(function () {
+        root.classList.remove('theme-transition');
+      }, 260);
       root.dataset.theme = next;
       try {
         localStorage.setItem('theme', next);

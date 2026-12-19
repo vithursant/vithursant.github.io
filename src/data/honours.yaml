@@ -1,5 +1,62 @@
-# Awards, honours and patents. Add entries as `- id`, `kind` (award | patent | service),
-# `title`, optional `detail`, `year` and `url`. The section is hidden while this list is empty.
+# Awards, honours and patents, shown on the Experience page in this order.
+# Fields: `id`, `kind` (award | patent | service), `title`, and optionally
+# `year` (free text, e.g. "Sept 2022"), `detail` and `url`.
+# The section is hidden while this list is empty.
+- id: linux-foundation-2022
+  kind: award
+  year: Sept 2022
+  title: Linux Foundation Scholarship, Open Source Development
+
+- id: cifar-dlrl-2022
+  kind: award
+  year: July 2022
+  title: CIFAR Deep Learning and Reinforcement Learning Summer School
+
+- id: neurips-travel-2019
+  kind: award
+  year: Dec 2019
+  title: NeurIPS 2019 Travel and Conference Grant
+
+- id: linux-foundation-2019
+  kind: award
+  year: Aug 2019
+  title: Linux Foundation Scholarship, Open Source Development
+
+- id: icml-amtl-travel-2019
+  kind: award
+  year: June 2019
+  title: ICML 2019 Adaptive and Multi-Task Learning Workshop Travel Award
+
+- id: vector-research-award-2019
+  kind: award
+  year: May 2019
+  title: Vector Institute for Artificial Intelligence Research Award
+
+- id: mit-bootcamp-2019
+  kind: award
+  year: Jan 2019
+  title: "MIT Workshop and Bootcamp: Nonconvex Optimization and Deep Learning"
+
+- id: tesla-standout-2018
+  kind: award
+  year: Sept 2018
+  title: Tesla Standout Performance Award, Machine Learning
+
+- id: vector-research-award-2018
+  kind: award
+  year: July 2018
+  title: Vector Institute for Artificial Intelligence Research Award
+
+- id: cifar-dlrl-2017
+  kind: award
+  year: July 2017
+  title: CIFAR Deep Learning and Reinforcement Learning Summer School
+
+- id: amazon-research-award-2017
+  kind: award
+  year: May 2017
+  title: Amazon Research Award (ARA)
+
 - id: patents
   kind: patent
   title: 10 patents in AI and machine learning
