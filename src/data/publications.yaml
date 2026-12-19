@@ -10,7 +10,6 @@
   venueShort: "arXiv"
   type: "report"
   topics: ["co-design", "efficient-inference"]
-  selected: true
   summary: "A co-design approach that optimizes silicon and model together to bring token generation close to its arithmetic energy floor, and then lowers the floor itself."
   links:
     arxiv: "https://arxiv.org/abs/2611.18859"
@@ -52,6 +51,7 @@
   venueShort: "ICML"
   type: "conference"
   topics: ["speculative-decoding", "multimodal"]
+  selected: true
   summary: "Improves speculative reasoning in large multimodal models with a reinforcement-learning objective that trains draft models to produce reasoning steps that are faithful to the target and concise."
   links:
     paper: "https://proceedings.mlr.press/v306/hu26ai.html"
@@ -73,6 +73,7 @@
   venueShort: "ICLR"
   type: "conference"
   topics: ["compression", "co-design"]
+  selected: true
   summary: "Unifies clustering and quantization to smooth outliers in low-precision, post-training-quantized Mixture-of-Experts models."
   links:
     paper: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/adb02256990eb4369268d554fbfc287f-Abstract-Conference.html"
@@ -138,6 +139,7 @@
   venueShort: "NeurIPS"
   type: "conference"
   topics: ["speculative-decoding", "multimodal"]
+  selected: true
   summary: "Speculative decoding for vision-language models that injects target-model features into the drafter through cross-attention, selects features by attention entropy and compresses visual tokens."
   links:
     paper: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f4fa321568853648f6bac184320a5f84-Abstract-Conference.html"
@@ -160,7 +162,6 @@
   venueNote: "Findings"
   type: "conference"
   topics: ["speculative-decoding", "multimodal", "compression"]
-  selected: true
   summary: "Adapts small language models into multimodal drafters for vision-language models and aligns them with the target through self-data distillation."
   links:
     paper: "https://doi.org/10.18653/v1/2025.findings-emnlp.656"
@@ -386,6 +387,7 @@
   venueShort: "MLSys"
   type: "conference"
   topics: ["efficient-training", "vision"]
+  selected: true
   summary: "A fully reversible bidirectional feature pyramid network, so multi-scale vision backbones can be trained without storing most activations."
   links:
     arxiv: "https://arxiv.org/abs/2206.14098"
