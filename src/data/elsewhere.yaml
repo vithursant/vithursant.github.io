@@ -1,0 +1,41 @@
+# Articles published on other sites, shown on the Writing page under "Elsewhere".
+# `publication` is the id of a related entry in publications.yaml (optional).
+
+- id: cerebras-reap
+  date: "2025-10-16"
+  title: "REAP: One-Shot Pruning for Trillion-Parameter Mixture-of-Experts Models"
+  outlet: Cerebras blog
+  note: "With Mike Lasby, Ivan Lazarevich, Nish Sinnadurai, Sean Lie and Yani Ioannou."
+  url: "https://www.cerebras.ai/blog/reap"
+  publication: reap
+
+- id: cerebras-llama31-quality
+  date: "2024-08-28"
+  title: "Llama3.1 Model Quality Evaluation: Cerebras, Groq, SambaNova, Together, and Fireworks"
+  outlet: Cerebras blog
+  note: "With Alex Tsaptsinos, Ian Milton, Ganesh Venkatesh, Valavan Manohararajah, Nish Sinnadurai and Sean Lie."
+  url: "https://www.cerebras.ai/blog/llama3.1-model-quality-evaluation-cerebras-groq-together-and-fireworks"
+
+- id: cerebras-variable-spdf
+  date: "2023-07-22"
+  title: "Accelerating Large Language Model Training with Variable Sparse Pre-training and Dense Fine-tuning"
+  outlet: Cerebras blog
+  note: "Contributor. Published under Abhay Gupta’s byline."
+  url: "https://www.cerebras.ai/blog/accelerating-llm-training-with-variable-sparse-pre-training-and-dense-fine-tuning"
+  publication: spdf
+
+- id: cerebras-sparse-ift
+  date: "2023-03-22"
+  title: "Can Sparsity Make AI Models More Accurate?"
+  outlet: Cerebras blog
+  note: "On Sparse-IFT. Published under Sean Lie’s byline."
+  url: "https://www.cerebras.ai/blog/can-sparsity-make-ai-models-more-accurate"
+  publication: sparse-ift
+
+- id: cerebras-spdf
+  date: "2023-03-21"
+  title: "Accelerating Large GPT Training with Sparse Pre-Training and Dense Fine-Tuning"
+  outlet: Cerebras blog
+  note: "On SPDF."
+  url: "https://www.cerebras.ai/blog/accelerating-large-gpt-training-with-sparse-pre-training-and-dense-fine-tuning"
+  publication: spdf

@@ -1,0 +1,110 @@
+---
+import Base from '../layouts/Base.astro';
+import { byDate, dayLabel } from '../lib';
+
+const all = await byDate('press');
+const launches = all.filter((p) => p.data.section === 'launch');
+const coverage = all.filter((p) => p.data.section === 'coverage');
+const talks = all.filter((p) => p.data.section === 'talk');
+const years = [...new Set(launches.map((p) => p.data.date.slice(0, 4)))];
+const rel = (url: string) => (url.startsWith('http') ? 'noopener' : undefined);
+---
+
+<Base
+  title="Press"
+  description="Inference launches, press coverage and talks from Vithursan Thangarasa's work on fast AI inference at Cerebras, including OpenAI, Cognition, Meta Llama and Qwen models."
+>
+  <div class="wrap">
+    <header class="page-head">
+      <p class="label">Press</p>
+      <h1>Launches, coverage and talks</h1>
+      <p class="lede">
+        Where the research shipped. From 2024 to 2026 my team and I at Cerebras worked on the inference
+        optimizations behind these model launches. Speeds are output tokens per second as announced at launch.
+      </p>
+    </header>
+
+    {
+      years.map((year, i) => (
+        <section class="band" aria-labelledby={`launch-${year}`}>
+          <div>
+            {i === 0 && <p class="label" style="margin-bottom: var(--s-3)">Inference launches</p>}
+            <h2 class="year-heading" id={`launch-${year}`}>
+              <span class="visually-hidden">Inference launches, </span>{year}
+            </h2>
+          </div>
+          <div class="band-body">
+            <ul class="launches">
+              {
+                launches
+                  .filter((p) => p.data.date.startsWith(year))
+                  .map((p) => (
+                    <li class="launch" id={p.id}>
+                      <time class="meta" datetime={p.data.date}>{dayLabel(p.data.date)}</time>
+                      <div>
+                        <h3 class="row-title">{p.data.title}</h3>
+                        {p.data.note && <p class="row-sub">{p.data.note}</p>}
+                        <p class="pub-foot">
+                          {p.data.links.map((l) => <a href={l.url} rel={rel(l.url)}>{l.label}</a>)}
+                        </p>
+                      </div>
+                      {p.data.speed && <p class="launch-speed">{p.data.speed}</p>}
+                    </li>
+                  ))
+              }
+            </ul>
+          </div>
+        </section>
+      ))
+    }
+
+    <section class="band" aria-labelledby="coverage">
+      <h2 class="label" id="coverage">Coverage</h2>
+      <div class="band-body">
+        <ul class="launches">
+          {
+            coverage.map((p) => (
+              <li class="launch" id={p.id}>
+                <time class="meta" datetime={p.data.date}>{dayLabel(p.data.date, true)}</time>
+                <div>
+                  <h3 class="row-title">
+                    <a href={p.data.links[0]?.url} rel="noopener">{p.data.title}</a>
+                  </h3>
+                  <p class="row-sub">
+                    {p.data.source}{p.data.note && `. ${p.data.note}`}
+                  </p>
+                </div>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="talks">
+      <h2 class="label" id="talks">Talks</h2>
+      <div class="band-body">
+        <ul class="launches">
+          {
+            talks.map((p) => (
+              <li class="launch" id={p.id}>
+                <time class="meta" datetime={p.data.date}>{dayLabel(p.data.date, true)}</time>
+                <div>
+                  <h3 class="row-title">
+                    <a href={p.data.links[0]?.url} rel="noopener">{p.data.title}</a>
+                  </h3>
+                  <p class="row-sub">
+                    {p.data.source}{p.data.note && `. ${p.data.note}`}
+                  </p>
+                </div>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="muted" style="margin-top: var(--s-5); font-size: var(--text-sm)">
+          Earlier research talks are in <a href="/writing/">Writing</a>.
+        </p>
+      </div>
+    </section>
+  </div>
+</Base>

@@ -1,0 +1,50 @@
+# Selected milestones shown on the home page, newest first.
+- id: exstill-report
+  year: "2026"
+  text: Published the Exstill technical report on co-designing silicon and model for next-token inference.
+  url: /publications/#exstill-technical-report
+- id: exstill-founded
+  year: "2026"
+  text: Left Cerebras after nearly seven years and co-founded Exstill.
+  url: https://www.linkedin.com/posts/vithursant_today-is-my-last-day-at-cerebras-i-first-share-7510782314205908992-wVzo/
+- id: openai-launches
+  year: "2026"
+  text: My team’s inference optimizations shipped in OpenAI’s GPT-5.3-Codex-Spark and GPT-5.6 Sol Ultrafast on Cerebras.
+  url: /press/
+- id: cerebras-nasdaq
+  year: "2026"
+  text: Cerebras listed on Nasdaq, seven years after I joined as an intern.
+  url: https://www.linkedin.com/posts/vithursant_cerebras-nasdaqlisted-share-7461013588464402433-r1Z8/
+- id: reap-iclr
+  year: "2026"
+  text: REAP and CodeQuant published at ICLR, DREAM-R at ICML and DREAM-S at ACL.
+  url: /publications/#reap
+- id: principal-2025
+  year: "2025"
+  text: Became Principal ML Research Scientist and Inference ML Lead at Cerebras, building a team of more than 15.
+  url: /experience/
+- id: mlsys-2025
+  year: "2025"
+  text: Self-data distillation published at MLSys, DREAM at NeurIPS and MASSV in Findings of EMNLP.
+  url: /publications/#self-data-distillation
+- id: icml-2024
+  year: "2024"
+  text: Sparse-IFT published at ICML; MediSwift in Findings of ACL.
+  url: /publications/#sparse-ift
+- id: cerebras-inference-2024
+  year: "2024"
+  text: Became Staff ML Research Scientist, leading LLM inference algorithms as Cerebras Inference launched.
+  url: /press/
+- id: uai-2023
+  year: "2023"
+  text: SPDF published at UAI; RevBiFPN at MLSys.
+  url: /publications/#spdf
+- id: cerebras-2020
+  year: "2020"
+  text: Joined Cerebras Systems as a machine learning research scientist.
+- id: masc-2019
+  year: "2019"
+  text: MASc from the University of Guelph, with a thesis on continual learning advised by Graham W. Taylor.
+- id: bmvc-2018
+  year: "2018"
+  text: First paper, on self-paced learning, at BMVC. Worked on computer vision at Tesla and research at Uber AI Labs.

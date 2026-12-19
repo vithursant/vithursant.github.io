@@ -1,0 +1,211 @@
+---
+import Base from '../layouts/Base.astro';
+import PubItem from '../components/PubItem.astro';
+import { TOPICS } from '../consts';
+import { getPeople, getPublications } from '../lib';
+
+const publications = await getPublications();
+const people = await getPeople();
+const selected = publications.filter((p) => p.data.selected);
+const years = [...new Set(publications.map((p) => p.data.year))].sort((a, b) => b - a);
+const venues = [...new Set(publications.map((p) => p.data.venueShort))].sort((a, b) => a.localeCompare(b));
+const topics = Object.entries(TOPICS).filter(([key]) => publications.some((p) => p.data.topics.includes(key)));
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Publications',
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: publications.map((p, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      item: {
+        '@type': 'ScholarlyArticle',
+        name: p.data.title,
+        author: p.data.authors.filter((a) => a !== '…').map((name) => ({ '@type': 'Person', name })),
+        datePublished: String(p.data.year),
+        url: p.data.links.paper ?? p.data.links.arxiv,
+      },
+    })),
+  },
+};
+---
+
+<Base
+  title="Publications"
+  description="Papers by Vithursan Thangarasa on efficient inference, speculative decoding, model compression, sparse training and continual learning."
+  jsonLd={jsonLd}
+>
+  <div class="wrap">
+    <header class="page-head">
+      <p class="label">Publications</p>
+      <h1>Papers, preprints and reports</h1>
+      <p class="lede">
+        {publications.length} entries from {years[years.length - 1]} to {years[0]}. Citation counts are on{' '}
+        <a href="https://scholar.google.com/citations?user=UUKxm4gAAAAJ" rel="noopener">Google Scholar</a>.
+      </p>
+    </header>
+
+    <section class="band" id="selected" aria-labelledby="selected-heading">
+      <h2 class="label" id="selected-heading">Selected</h2>
+      <div class="band-body">
+        <ul class="pubs">
+          {selected.map((pub) => <PubItem pub={pub} people={people} compact idPrefix="sel-" />)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="band no-js-hide" aria-labelledby="filter-heading">
+      <h2 class="label" id="filter-heading">Find</h2>
+      <div class="band-body">
+        <form class="filters" id="pub-filters" role="search" aria-label="Filter publications">
+          <label>
+            <span class="label">Search</span>
+            <input class="field" type="search" id="pub-q" name="q" placeholder="Title, author or venue" autocomplete="off" />
+          </label>
+          <label>
+            <span class="label">Topic</span>
+            <select class="field" id="pub-topic" name="topic">
+              <option value="">All topics</option>
+              {topics.map(([key, label]) => <option value={key}>{label}</option>)}
+            </select>
+          </label>
+          <label>
+            <span class="label">Year</span>
+            <select class="field" id="pub-year" name="year">
+              <option value="">All years</option>
+              {years.map((y) => <option value={y}>{y}</option>)}
+            </select>
+          </label>
+          <label>
+            <span class="label">Venue</span>
+            <select class="field" id="pub-venue" name="venue">
+              <option value="">All venues</option>
+              {venues.map((v) => <option value={v}>{v}</option>)}
+            </select>
+          </label>
+        </form>
+        <div class="filter-status">
+          <p class="meta" id="pub-count" role="status" aria-live="polite"></p>
+          <button class="text-button meta" type="button" id="pub-reset" hidden>Clear filters</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="all-pubs">
+      {
+        years.map((year) => (
+          <section class="band" data-year-group={year} aria-labelledby={`y${year}`}>
+            <h2 class="year-heading" id={`y${year}`}>{year}</h2>
+            <div class="band-body">
+              <ul class="pubs">
+                {publications.filter((p) => p.data.year === year).map((pub) => <PubItem pub={pub} people={people} />)}
+              </ul>
+            </div>
+          </section>
+        ))
+      }
+      <p class="band muted" id="pub-empty" hidden>No publications match these filters.</p>
+    </div>
+  </div>
+</Base>
+
+<script is:inline>
+  (function () {
+    // BibTeX: expand/collapse and copy to clipboard.
+    document.addEventListener('click', function (event) {
+      var toggle = event.target.closest('[data-bib-toggle]');
+      if (toggle) {
+        var box = document.getElementById(toggle.getAttribute('aria-controls'));
+        var open = box.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', String(open));
+        return;
+      }
+      var copy = event.target.closest('[data-bib-copy]');
+      if (copy) {
+        var text = copy.parentElement.querySelector('code').textContent;
+        navigator.clipboard.writeText(text).then(function () {
+          copy.textContent = 'Copied';
+          setTimeout(function () {
+            copy.textContent = 'Copy';
+          }, 1600);
+        });
+      }
+    });
+
+    // Search and filters.
+    var q = document.getElementById('pub-q');
+    var topic = document.getElementById('pub-topic');
+    var year = document.getElementById('pub-year');
+    var venue = document.getElementById('pub-venue');
+    var items = Array.prototype.slice.call(document.querySelectorAll('#all-pubs .pub'));
+    var groups = Array.prototype.slice.call(document.querySelectorAll('[data-year-group]'));
+    var featured = document.getElementById('selected');
+    var count = document.getElementById('pub-count');
+    var reset = document.getElementById('pub-reset');
+    var empty = document.getElementById('pub-empty');
+
+    function apply(updateUrl) {
+      var words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      var active = words.length || topic.value || year.value || venue.value;
+      var shown = 0;
+      items.forEach(function (item) {
+        var ok =
+          (!topic.value || item.dataset.topics.split(' ').indexOf(topic.value) !== -1) &&
+          (!year.value || item.dataset.year === year.value) &&
+          (!venue.value || item.dataset.venue === venue.value) &&
+          words.every(function (w) {
+            return item.dataset.text.indexOf(w) !== -1;
+          });
+        item.hidden = !ok;
+        if (ok) shown++;
+      });
+      groups.forEach(function (group) {
+        group.hidden = !group.querySelector('.pub:not([hidden])');
+      });
+      featured.hidden = !!active;
+      reset.hidden = !active;
+      empty.hidden = shown !== 0;
+      count.textContent = active ? shown + ' of ' + items.length + ' publications' : items.length + ' publications';
+      if (updateUrl) {
+        var params = new URLSearchParams();
+        if (q.value.trim()) params.set('q', q.value.trim());
+        if (topic.value) params.set('topic', topic.value);
+        if (year.value) params.set('year', year.value);
+        if (venue.value) params.set('venue', venue.value);
+        var query = params.toString();
+        history.replaceState(null, '', location.pathname + (query ? '?' + query : '') + location.hash);
+      }
+    }
+
+    var params = new URLSearchParams(location.search);
+    q.value = params.get('q') || '';
+    [
+      [topic, 'topic'],
+      [year, 'year'],
+      [venue, 'venue'],
+    ].forEach(function (pair) {
+      var value = params.get(pair[1]);
+      if (value && pair[0].querySelector('option[value="' + CSS.escape(value) + '"]')) pair[0].value = value;
+    });
+
+    q.addEventListener('input', function () {
+      apply(true);
+    });
+    [topic, year, venue].forEach(function (el) {
+      el.addEventListener('change', function () {
+        apply(true);
+      });
+    });
+    document.getElementById('pub-filters').addEventListener('submit', function (event) {
+      event.preventDefault();
+    });
+    reset.addEventListener('click', function () {
+      q.value = topic.value = year.value = venue.value = '';
+      apply(true);
+      q.focus();
+    });
+    apply(false);
+  })();
+</script>

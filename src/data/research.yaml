@@ -1,0 +1,59 @@
+# Research areas, in display order. `topic` links an area to the `topics`
+# used in publications.yaml, so related papers are listed automatically.
+- id: efficient-inference
+  title: Efficient AI inference
+  topic: efficient-inference
+  also: [speculative-decoding, compression]
+  body: >-
+    Most of what AI does, it does one token at a time, and the cost of each
+    token is far above the arithmetic it requires. I work on closing that gap
+    end to end: the model, the serving stack and the hardware underneath.
+
+- id: speculative-decoding
+  title: Speculative decoding
+  topic: speculative-decoding
+  body: >-
+    A small draft model proposes tokens and a large target model verifies
+    them in parallel. My work looks at what makes a good drafter (sparse,
+    self-distilled, multimodal) and at deciding online how much to draft.
+
+- id: compression
+  title: Model compression, distillation, sparsity and quantization
+  topic: compression
+  body: >-
+    Pruning, sparse training, self-data distillation and low-precision
+    quantization for large language models and Mixture-of-Experts models,
+    with an emphasis on methods that hold up on generative tasks.
+
+- id: foundation-models
+  title: Large language and multimodal foundation models
+  topic: multimodal
+  also: [efficient-training]
+  body: >-
+    Efficient pre-training and fine-tuning of language models, and
+    extending inference-time acceleration from text to vision-language
+    models and multimodal reasoning.
+
+- id: co-design
+  title: ML and hardware co-design
+  topic: co-design
+  body: >-
+    Choosing the model's shape and the silicon together rather than fitting
+    one to the other afterwards. This is the centre of my work at Exstill
+    and grew out of years of building models for wafer-scale hardware.
+
+- id: continual-learning
+  title: Continual learning
+  topic: continual-learning
+  body: >-
+    Networks that learn tasks in sequence without forgetting earlier ones.
+    My graduate work used differentiable Hebbian plasticity to consolidate
+    what a network has already learned.
+
+- id: agentic-physical
+  title: Agentic and physical AI
+  topic: ""
+  body: >-
+    In an agent or a robot, a machine waits on every token rather than a
+    person. I am interested in what fast, cheap inference makes possible
+    there, and in the models those settings need.

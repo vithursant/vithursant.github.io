@@ -1,0 +1,155 @@
+# Professional experience, newest first. Each organisation has one or more roles.
+# `start` / `end` are free text ("Aug 2022"); leave `end` empty for a current role.
+# `logo` is the name of a file in public/images/logos/ (without .png); leave it out
+# to show the organisation's initial instead. Make one with scripts/make-logo.mjs.
+# The page shows every role on one timeline, sorted by start date.
+# See README.md → "Edit experience" for the field reference.
+
+- id: exstill
+  org: Exstill
+  logo: exstill
+  url: https://exstill.ai
+  current: true
+  roles:
+    - title: Co-founder and Chief AI Architect
+      start: Oct 2026
+      end: ""
+      summary: >-
+        I lead Exstill's AI strategy, research and engineering, where machine
+        learning, inference systems and silicon meet. We optimize model
+        architectures and silicon jointly, from first principles, to push
+        inference toward its limits of speed and energy efficiency, from the
+        data center to physical AI.
+      highlights:
+        - "Research across efficient architectures, training and distillation, speculative decoding, agentic and multimodal models, and AI-driven hardware optimization."
+        - "Building the founding technical team."
+        - "Co-author of the Exstill technical report (arXiv:2611.18859)."
+
+- id: cerebras
+  org: Cerebras Systems
+  logo: cerebras
+  url: https://www.cerebras.ai
+  roles:
+    - title: Principal ML Research Scientist and Inference ML Lead
+      start: Feb 2025
+      end: Oct 2026
+      summary: >-
+        Built and led a team of more than 15 ML researchers and engineers
+        working on efficient inference for large language models,
+        Mixture-of-Experts models, multimodal models and agentic workloads.
+        Owned the technical strategy and research roadmap for inference ML.
+      highlights:
+        - "Led development of speculative decoding and inference optimization techniques co-designed for Cerebras hardware, raising generation throughput for frontier-scale models."
+        - "Helped deliver the ML optimizations behind OpenAI's GPT-5.6 Sol Ultrafast on Cerebras at up to 750 tokens/s, along with inference work with Cognition and research collaborations with Meta and other AI labs."
+        - "Drove execution across model architecture, algorithms, compiler, runtime, distributed systems, cloud infrastructure and hardware to take research into production."
+        - "Research in speculative decoding, distillation, sparse attention, pruning, quantization, synthetic data generation, alignment and ML–hardware co-design, published at NeurIPS, ICML, ICLR, ACL, EMNLP and MLSys."
+    - title: Staff ML Research Scientist
+      start: May 2024
+      end: Feb 2025
+      summary: >-
+        Led development of LLM inference algorithms for the Cerebras
+        Wafer-Scale Engine: speculative decoding, model compression and
+        hardware-aware inference optimization.
+      highlights:
+        - "Developed techniques that showed up to 15× higher generation speed than conventional GPU inference baselines on targeted workloads."
+        - "Brought up and optimized Llama 3, Llama 4, Mistral and other large transformer models on wafer-scale hardware."
+        - "Worked with model, compiler, runtime, systems and product teams to move new ML techniques into production."
+        - "Helped lay the technical foundations of what became Cerebras's Inference ML organization and optimization stack."
+    - title: Senior ML Research Scientist
+      start: July 2022
+      end: May 2024
+      summary: >-
+        Led research in sparse neural networks, efficient LLM training and
+        model compression, with techniques that cut training compute by 2 to
+        5× while preserving downstream quality.
+      highlights:
+        - "Co-developed Sparse-IFT and SPDF for training large models efficiently under fixed compute budgets."
+        - "Worked with research, software and systems teams to turn sparse-training algorithms into capabilities across the Cerebras ML software and hardware stack."
+        - "Published at ICML, ACL, UAI, NeurIPS and MLSys, and mentored researchers and interns."
+    - title: ML Research Scientist
+      start: Jan 2020
+      end: July 2022
+      summary: >-
+        Developed algorithms for efficient deep learning on wafer-scale
+        systems, across computer vision, NLP, sparsity and large-scale
+        training.
+      highlights:
+        - "Worked where ML algorithms meet new hardware architectures, which became the basis for later work on efficient LLM training and inference."
+        - "Contributed to research and production work bringing new ML techniques to the Wafer-Scale Engine."
+    - title: Machine Learning Research Engineer
+      start: May 2019
+      end: Sept 2019
+      location: San Francisco Bay Area
+
+- id: durham-college
+  org: Durham College
+  logo: durham-college
+  url: https://durhamcollege.ca
+  roles:
+    - title: Principal Investigator, AI Hub
+      start: May 2024
+      end: Nov 2024
+
+- id: uber-ai
+  org: Uber AI Labs
+  logo: uber
+  url: https://www.uber.com/us/en/uberai/
+  location: San Francisco Bay Area
+  roles:
+    - title: Research Scientist
+      start: Oct 2018
+      end: Feb 2019
+
+- id: tesla
+  org: Tesla
+  logo: tesla
+  url: https://www.tesla.com
+  location: San Francisco Bay Area
+  roles:
+    - title: Machine Learning Engineer, Computer Vision
+      start: May 2018
+      end: Sept 2018
+
+- id: vector-institute
+  org: Vector Institute
+  url: https://vectorinstitute.ai
+  location: Toronto, Canada
+  roles:
+    - title: Machine Learning Researcher
+      start: May 2017
+      end: Dec 2019
+
+- id: scotiabank
+  org: Scotiabank
+  logo: scotiabank
+  url: https://www.scotiabank.com
+  roles:
+    - title: Deep Learning Data Scientist
+      start: Sept 2016
+      end: Dec 2016
+
+- id: onsemi
+  org: ON Semiconductor
+  logo: onsemi
+  url: https://www.onsemi.com
+  roles:
+    - title: Hardware and Systems Developer
+      start: May 2016
+      end: Aug 2016
+
+- id: evertz
+  org: Evertz Microsystems
+  logo: evertz
+  url: https://evertz.com
+  roles:
+    - title: Software Engineer, Video Compression
+      start: Jan 2015
+      end: Aug 2015
+
+- id: jamdeo
+  org: Jamdeo
+  url: https://www.linkedin.com/company/jamdeo-flextronics-&-hisense-joint-venture/about/
+  roles:
+    - title: Mobile Application Developer, Android
+      start: May 2014
+      end: Aug 2014

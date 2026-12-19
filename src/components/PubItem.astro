@@ -1,0 +1,80 @@
+---
+import { LINK_LABELS, PUB_TYPES, SITE, TOPICS } from '../consts';
+import { venueLabel, type Publication } from '../lib';
+
+interface Props {
+  pub: Publication;
+  people?: Record<string, string>;
+  /** compact: title, authors and venue only (home page, featured lists) */
+  compact?: boolean;
+  /** Prefix for the element id, so one paper can appear twice on a page. */
+  idPrefix?: string;
+  heading?: 'h3' | 'h4';
+}
+
+const { pub, people = {}, compact = false, idPrefix = '', heading: Heading = 'h3' } = Astro.props;
+const d = pub.data;
+const links = Object.entries(d.links).filter(([key]) => key in LINK_LABELS);
+const equal = new Set(d.equalContribution);
+const searchText = [d.title, d.authors.join(' '), d.venue, d.venueShort, d.year, d.topics.map((t) => TOPICS[t] ?? t).join(' ')]
+  .join(' ')
+  .toLowerCase();
+---
+
+<li
+  class="pub"
+  id={`${idPrefix}${pub.id}`}
+  data-year={d.year}
+  data-venue={d.venueShort}
+  data-topics={d.topics.join(' ')}
+  data-text={searchText}
+>
+  <Heading class="pub-title">{d.title}</Heading>
+  <p class="pub-authors">
+    {
+      d.authors.map((name, i) => (
+        <>
+          {name === SITE.name ? (
+            <span class="me">{name}</span>
+          ) : people[name] ? (
+            <a href={people[name]} rel="noopener">{name}</a>
+          ) : (
+            <span>{name}</span>
+          )}{equal.has(name) && <sup title="Equal contribution">*</sup>}{i < d.authors.length - 1 && ', '}
+        </>
+      ))
+    }
+    {d.authorsNote && <span> ({d.authorsNote})</span>}
+  </p>
+  <p class="pub-venue">
+    {venueLabel(pub)}
+    {d.note && <span class="pub-note"> · {d.note}</span>}
+  </p>
+  {!compact && d.summary && <p class="pub-summary">{d.summary}</p>}
+  <div class="pub-foot">
+    {links.map(([key, href]) => <a href={href} rel={href.startsWith('http') ? 'noopener' : undefined}>{LINK_LABELS[key]}</a>)}
+    {
+      !compact && d.bibtex && (
+        <button class="text-button no-js-hide" type="button" data-bib-toggle aria-expanded="false" aria-controls={`bib-${idPrefix}${pub.id}`}>
+          BibTeX
+        </button>
+      )
+    }
+    {
+      !compact && (
+        <span class="pub-topics meta">
+          {d.type !== 'conference' && `${PUB_TYPES[d.type]} · `}
+          {d.topics.map((t) => TOPICS[t] ?? t).join(' · ')}
+        </span>
+      )
+    }
+  </div>
+  {
+    !compact && d.bibtex && (
+      <div class="bib" id={`bib-${idPrefix}${pub.id}`}>
+        <pre><code>{d.bibtex.trim()}</code></pre>
+        <button class="copy no-js-hide" type="button" data-bib-copy>Copy</button>
+      </div>
+    )
+  }
+</li>

@@ -1,60 +1,19 @@
-.jekyll-cache/
-=1.8.2
-_site/=1.8.2
+# build output
+dist/
+.astro/
 
-# Windows image file caches
-Thumbs.db
-ehthumbs.db
-
+# dependencies
 node_modules/
-bower_components/
 
-# Folder config file
-Desktop.ini
+# logs
+npm-debug.log*
 
-# Recycle Bin used on file shares
-$RECYCLE.BIN/
+# environment variables
+.env
+.env.production
 
-# Windows Installer files
-*.cab
-*.msi
-*.msm
-*.msp
-
-# Windows shortcuts
-*.lnk
-
-# =========================
-# Operating System Files
-# =========================
-
-# OSX
-# =========================
-
+# OS / editor
 .DS_Store
-.AppleDouble
-.LSOverride
+Thumbs.db
+.idea/
 
-# Thumbnails
-._*
-
-# Files that might appear in the root of a volume
-.DocumentRevisions-V100
-.fseventsd
-.Spotlight-V100
-.TemporaryItems
-.Trashes
-.VolumeIcon.icns
-
-# Directories potentially created on remote AFP share
-.AppleDB
-.AppleDesktop
-Network Trash Folder
-Temporary Items
-.apdisk
-
-
-.asset-cache
-.bundle
-.jekyll-assets-cache
-.sass-cache

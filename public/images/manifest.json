@@ -1,0 +1,325 @@
+{
+ "/images/BuildingAcademicWeb/jabref_pllinks.png": {
+  "width": 1186,
+  "height": 686
+ },
+ "/images/BuildingAcademicWeb/jabref_pllinks2.png": {
+  "width": 1218,
+  "height": 162
+ },
+ "/images/CV/banknote.png": {
+  "width": 512,
+  "height": 512,
+  "webp": "/images/CV/banknote.webp"
+ },
+ "/images/CV/business.png": {
+  "width": 512,
+  "height": 483
+ },
+ "/images/CV/computer1.png": {
+  "width": 512,
+  "height": 512
+ },
+ "/images/CV/computer2.png": {
+  "width": 512,
+  "height": 512
+ },
+ "/images/CV/display.png": {
+  "width": 512,
+  "height": 480,
+  "webp": "/images/CV/display.webp"
+ },
+ "/images/CV/settings.png": {
+  "width": 512,
+  "height": 512,
+  "webp": "/images/CV/settings.webp"
+ },
+ "/images/CV/study.png": {
+  "width": 512,
+  "height": 448,
+  "webp": "/images/CV/study.webp"
+ },
+ "/images/CV/study2.png": {
+  "width": 512,
+  "height": 512
+ },
+ "/images/CV/talk.png": {
+  "width": 512,
+  "height": 423
+ },
+ "/images/CV/world.png": {
+  "width": 496,
+  "height": 496,
+  "webp": "/images/CV/world.webp"
+ },
+ "/images/DHP_for_Continual_Learning.png": {
+  "width": 2270,
+  "height": 1600,
+  "webp": "/images/DHP_for_Continual_Learning.webp"
+ },
+ "/images/Sudoku/0-sudoku.jpg": {
+  "width": 1700,
+  "height": 1113,
+  "webp": "/images/Sudoku/0-sudoku.webp"
+ },
+ "/images/Sudoku/1-canny.png": {
+  "width": 1735,
+  "height": 1199,
+  "webp": "/images/Sudoku/1-canny.webp"
+ },
+ "/images/Sudoku/2-hough-classified-lines.jpg": {
+  "width": 600,
+  "height": 398,
+  "webp": "/images/Sudoku/2-hough-classified-lines.webp"
+ },
+ "/images/Sudoku/2-hough-raw-lines.png": {
+  "width": 600,
+  "height": 387,
+  "webp": "/images/Sudoku/2-hough-raw-lines.webp"
+ },
+ "/images/Sudoku/3-intersections.png": {
+  "width": 600,
+  "height": 383,
+  "webp": "/images/Sudoku/3-intersections.webp"
+ },
+ "/images/Sudoku/4-cells.png": {
+  "width": 600,
+  "height": 377,
+  "webp": "/images/Sudoku/4-cells.webp"
+ },
+ "/images/Sudoku/5-solved.png": {
+  "width": 600,
+  "height": 366,
+  "webp": "/images/Sudoku/5-solved.webp"
+ },
+ "/images/Sudoku/BoxesTh.png": {
+  "width": 404,
+  "height": 227
+ },
+ "/images/Sudoku/Frame.png": {
+  "width": 1280,
+  "height": 720,
+  "webp": "/images/Sudoku/Frame.webp"
+ },
+ "/images/Sudoku/SudokuBox.png": {
+  "width": 438,
+  "height": 422,
+  "webp": "/images/Sudoku/SudokuBox.webp"
+ },
+ "/images/Sudoku/SudokuNumbers.png": {
+  "width": 1280,
+  "height": 720,
+  "webp": "/images/Sudoku/SudokuNumbers.webp"
+ },
+ "/images/Sudoku/SudokuTh.png": {
+  "width": 438,
+  "height": 422
+ },
+ "/images/alg1.png": {
+  "width": 1427,
+  "height": 1073,
+  "webp": "/images/alg1.webp"
+ },
+ "/images/apple-icon-precomposed.png": {
+  "width": 192,
+  "height": 192,
+  "webp": "/images/apple-icon-precomposed.webp"
+ },
+ "/images/benchmark.svg": {
+  "width": 1228,
+  "height": 814
+ },
+ "/images/bmvc.png": {
+  "width": 1034,
+  "height": 1460,
+  "webp": "/images/bmvc.webp"
+ },
+ "/images/cl/mlp.jpg": {
+  "width": 800,
+  "height": 634,
+  "webp": "/images/cl/mlp.webp"
+ },
+ "/images/cl/self_driving_simulator.gif": {
+  "width": 800,
+  "height": 450
+ },
+ "/images/deep_learning.png": {
+  "width": 343,
+  "height": 219
+ },
+ "/images/deep_learning2.png": {
+  "width": 718,
+  "height": 564
+ },
+ "/images/deep_learning3.png": {
+  "width": 826,
+  "height": 578
+ },
+ "/images/deep_vs_gan_evolution.png": {
+  "width": 1200,
+  "height": 800,
+  "webp": "/images/deep_vs_gan_evolution.webp"
+ },
+ "/images/devops_titlepage.png": {
+  "width": 2410,
+  "height": 1362,
+  "webp": "/images/devops_titlepage.webp"
+ },
+ "/images/dl_evolution_all.png": {
+  "width": 1200,
+  "height": 800,
+  "webp": "/images/dl_evolution_all.webp"
+ },
+ "/images/dl_evolution_separated.png": {
+  "width": 1200,
+  "height": 800,
+  "webp": "/images/dl_evolution_separated.webp"
+ },
+ "/images/dl_evolution_separated_2.png": {
+  "width": 1200,
+  "height": 800,
+  "webp": "/images/dl_evolution_separated_2.webp"
+ },
+ "/images/gem_titlepage.png": {
+  "width": 2774,
+  "height": 1570,
+  "webp": "/images/gem_titlepage.webp"
+ },
+ "/images/icmldraw.svg": {
+  "width": 1520,
+  "height": 391
+ },
+ "/images/icmldraw19_1.svg": {
+  "width": 1089,
+  "height": 277
+ },
+ "/images/icmldraw2.svg": {
+  "width": 1514,
+  "height": 385
+ },
+ "/images/jordi.png": {
+  "width": 330,
+  "height": 548,
+  "webp": "/images/jordi.webp"
+ },
+ "/images/l2t_titlepage.png": {
+  "width": 2438,
+  "height": 1368,
+  "webp": "/images/l2t_titlepage.webp"
+ },
+ "/images/logos/cerebras.png": {
+  "width": 192,
+  "height": 192
+ },
+ "/images/logos/durham-college.png": {
+  "width": 192,
+  "height": 192
+ },
+ "/images/logos/evertz.png": {
+  "width": 192,
+  "height": 192
+ },
+ "/images/logos/exstill.png": {
+  "width": 192,
+  "height": 192
+ },
+ "/images/logos/onsemi.png": {
+  "width": 192,
+  "height": 192
+ },
+ "/images/logos/scotiabank.png": {
+  "width": 192,
+  "height": 192
+ },
+ "/images/logos/tesla.png": {
+  "width": 192,
+  "height": 192
+ },
+ "/images/logos/uber.png": {
+  "width": 192,
+  "height": 192
+ },
+ "/images/logos/university-of-guelph.png": {
+  "width": 192,
+  "height": 192
+ },
+ "/images/mountain.jpg": {
+  "width": 4096,
+  "height": 699,
+  "webp": "/images/mountain.webp"
+ },
+ "/images/mountain.png": {
+  "width": 2607,
+  "height": 501,
+  "webp": "/images/mountain.webp"
+ },
+ "/images/other_evolution.png": {
+  "width": 1200,
+  "height": 800,
+  "webp": "/images/other_evolution.webp"
+ },
+ "/images/other_evolution_2.png": {
+  "width": 1200,
+  "height": 800,
+  "webp": "/images/other_evolution_2.webp"
+ },
+ "/images/panorammountainlake-447435.jpg": {
+  "width": 2800,
+  "height": 900,
+  "webp": "/images/panorammountainlake-447435.webp"
+ },
+ "/images/results.png": {
+  "width": 2238,
+  "height": 854,
+  "webp": "/images/results.webp"
+ },
+ "/images/revup.png": {
+  "width": 2322,
+  "height": 1634,
+  "webp": "/images/revup.webp"
+ },
+ "/images/tesla.gif": {
+  "width": 500,
+  "height": 288
+ },
+ "/images/thesis.jpg": {
+  "width": 1200,
+  "height": 1284,
+  "webp": "/images/thesis.webp"
+ },
+ "/images/thesis_.jpg": {
+  "width": 1190,
+  "height": 1274,
+  "webp": "/images/thesis_.webp"
+ },
+ "/images/thesix.jpg": {
+  "width": 3678,
+  "height": 1019,
+  "webp": "/images/thesix.webp"
+ },
+ "/images/trees.jpg": {
+  "width": 3990,
+  "height": 757,
+  "webp": "/images/trees.webp"
+ },
+ "/images/ufl_1.png": {
+  "width": 1586,
+  "height": 1052,
+  "webp": "/images/ufl_1.webp"
+ },
+ "/images/ufl_2.png": {
+  "width": 1372,
+  "height": 1154,
+  "webp": "/images/ufl_2.webp"
+ },
+ "/images/xkcd_deep.png": {
+  "width": 1200,
+  "height": 800,
+  "webp": "/images/xkcd_deep.webp"
+ },
+ "/images/xkcd_deep2.png": {
+  "width": 1200,
+  "height": 800,
+  "webp": "/images/xkcd_deep2.webp"
+ }
+}

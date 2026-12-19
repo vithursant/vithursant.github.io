@@ -1,0 +1,215 @@
+# Launches, coverage and talks shown on the Press page.
+# section: launch | coverage | talk. `date` is YYYY-MM-DD; entries are sorted by it, newest first.
+# See README.md → "Add a launch, article or talk".
+
+- id: gpt-5-6
+  section: launch
+  date: "2026-08-27"
+  title: "OpenAI GPT-5.6 Sol Ultrafast on Cerebras"
+  speed: "up to 750 tokens/s"
+  note: "My team drove the inference ML optimizations behind its generation speed, up to 14× faster than standard processing."
+  links:
+    - { label: "OpenAI post", url: "https://www.linkedin.com/posts/a-first-look-at-ultrafast-mode-gpt-56-sol-ugcPost-7493712952735272960-67WU/" }
+    - { label: "Cerebras post", url: "https://www.linkedin.com/posts/gpt-56-sol-ultrafast-runs-up-to-14x-faster-ugcPost-7493715059823505408-u4kL/" }
+    - { label: "My post", url: "https://www.linkedin.com/posts/vithursant_cerebras-openai-solultrafast-ugcPost-7498832182644252672-wx7O/" }
+
+- id: gpt-5-3-codex-spark
+  section: launch
+  date: "2026-02-13"
+  title: "OpenAI GPT-5.3-Codex-Spark"
+  speed: "more than 1,000 tokens/s"
+  note: "The first release of the OpenAI and Cerebras partnership, powered by inference optimization techniques built by my team."
+  links:
+    - { label: "Announcement by Sean Lie", url: "https://www.linkedin.com/posts/sean-lie-4a80097_today-we-launched-gpt53codexspark-this-share-7427914445848227840-SA-h/" }
+
+- id: swe-1-5
+  section: launch
+  date: "2025-10-29"
+  title: "Cognition SWE-1.5 in Windsurf"
+  note: "A custom draft model and other agentic optimizations from my team."
+  links:
+    - { label: "SWE-1.5 announcement", url: "https://www.linkedin.com/posts/introducing-swe-15-our-fast-agent-model-share-7389433211732451328-HsA6/" }
+    - { label: "Cerebras on SWE-1.5", url: "https://www.linkedin.com/posts/today-cognition-released-swe-15-the-world-share-7389463380459192320-0NEc/" }
+
+- id: swe-grep
+  section: launch
+  date: "2025-10-16"
+  title: "Cognition SWE-grep and SWE-grep-mini"
+  speed: "650 and 2,800 tokens/s"
+  note: "Cognition’s custom retrieval models, deployed and optimized on Cerebras."
+  links:
+    - { label: "Cognition blog", url: "https://cognition.com/blog/swe-grep#data-and-evals" }
+    - { label: "My post", url: "https://www.linkedin.com/posts/vithursant_cognition-introducing-swe-grep-and-swe-grep-mini-share-7384839981887868928-HvMJ/" }
+
+- id: gpt-oss-120b
+  section: launch
+  date: "2025-08-05"
+  title: "OpenAI gpt-oss-120B, live on launch day"
+  speed: "about 3,000 tokens/s"
+  links:
+    - { label: "Announcement", url: "https://www.linkedin.com/posts/openai-gpt-oss-120b-runs-at-3000-tokssec-ugcPost-7358552312941867008-eRp4/" }
+    - { label: "Comparison with Nvidia Blackwell", url: "https://www.linkedin.com/posts/how-does-cerebras-compare-to-nvidia-blackwell-share-7364711787872583682-MIwk/" }
+
+- id: qwen3-coder-480b
+  section: launch
+  date: "2025-08-01"
+  title: "Qwen3 Coder 480B"
+  speed: "2,000 tokens/s"
+  links:
+    - { label: "Cerebras blog", url: "https://www.cerebras.ai/blog/qwen3-coder-480b-is-live-on-cerebras" }
+
+- id: qwen3-235b-thinking
+  section: launch
+  date: "2025-07-31"
+  title: "Qwen3 235B Thinking"
+  speed: "1,700 tokens/s"
+  links:
+    - { label: "My post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7356801685798731776/" }
+
+- id: qwen3-235b-instruct
+  section: launch
+  date: "2025-07-29"
+  title: "Qwen3 235B Instruct"
+  speed: "1,400 tokens/s"
+  links:
+    - { label: "My post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7356073785944403969/" }
+
+- id: llama-4-maverick
+  section: launch
+  date: "2025-05-28"
+  title: "Llama 4 Maverick"
+  speed: "2,500 tokens/s"
+  note: "Artificial Analysis independently measured 2,522 tokens/s, more than twice the Nvidia Blackwell result on the same model."
+  links:
+    - { label: "My post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7333886077365063681/" }
+    - { label: "Cerebras announcement", url: "https://www.linkedin.com/posts/%F0%9D%97%96%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%AF%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%80-%F0%9D%97%9D%F0%9D%98%82%F0%9D%98%80%F0%9D%98%81-%F0%9D%97%95%F0%9D%97%B2%F0%9D%97%AE%F0%9D%98%81-%F0%9D%97%A1%F0%9D%97%A9%F0%9D%97%9C-ugcPost-7333524268359569409-40OQ/" }
+
+- id: qwen3-32b
+  section: launch
+  date: "2025-05-17"
+  title: "Qwen3 32B"
+  speed: "2,400 tokens/s"
+  links:
+    - { label: "My post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7329574364415254529/" }
+
+- id: llama-4-scout
+  section: launch
+  date: "2025-04-10"
+  title: "Llama 4 Scout"
+  speed: "2,600 tokens/s"
+  links:
+    - { label: "My post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7316101353682935811/" }
+
+- id: deepseek-r1-distill
+  section: launch
+  date: "2025-03-24"
+  title: "DeepSeek R1 Distill Llama 70B"
+  speed: "1,800 tokens/s"
+  links:
+    - { label: "My post", url: "https://www.linkedin.com/posts/vithursant_cerebras-systems-recently-achieved-1800-share-7309749979210727424-yVoo/" }
+
+- id: llama-3-3-70b
+  section: launch
+  date: "2025-03-19"
+  title: "Llama 3.3 70B"
+  speed: "2,500 tokens/s"
+  links:
+    - { label: "My post", url: "https://www.linkedin.com/posts/vithursant_llms-machinelearning-inference-share-7308029499617513472-KFoG/" }
+
+- id: perplexity-sonar
+  section: launch
+  date: "2025-02-11"
+  title: "Perplexity Sonar"
+  speed: "1,200 tokens/s"
+  note: "Nearly ten times faster than Gemini 2.0 Flash."
+  links:
+    - { label: "My post", url: "https://www.linkedin.com/posts/vithursant_perplexitys-sonar-powered-by-cerebras-systems-ugcPost-7295168377994588162-7bDI/" }
+
+- id: mistral-le-chat
+  section: launch
+  date: "2025-02-06"
+  title: "Mistral Le Chat"
+  speed: "1,100 tokens/s"
+  links:
+    - { label: "Cerebras blog", url: "https://www.cerebras.ai/blog/mistral-le-chat" }
+
+- id: llama-3-1-405b
+  section: launch
+  date: "2024-11-18"
+  title: "Llama 3.1 405B Instruct"
+  speed: "969 tokens/s"
+  links:
+    - { label: "Forbes", url: "https://www.forbes.com/sites/karlfreund/2024/11/18/cerebras-now-the-fastest-llm-inference-processor--its-not-even-close/" }
+
+- id: llama-3-1-70b
+  section: launch
+  date: "2024-10-24"
+  title: "Llama 3.1 70B Instruct"
+  speed: "2,100 tokens/s"
+  note: "With no loss in model quality."
+  links:
+    - { label: "My post", url: "https://www.linkedin.com/posts/vithursant_llm-inference-cerebras-share-7255233807656615936-6wry/" }
+    - { label: "Benchmark post", url: "https://www.linkedin.com/posts/cerebras-has-launched-a-major-upgrade-and-share-7255238692364013568-HsdU/" }
+
+- id: cerebras-inference-launch
+  section: launch
+  date: "2024-08-27"
+  title: "Cerebras Inference launches"
+  speed: "450 to 1,850 tokens/s"
+  note: "1,850 tokens/s on Llama 3.1 8B and 450 tokens/s on Llama 3.1 70B."
+  links:
+    - { label: "My post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7234300644113707011/" }
+
+- id: marktechpost-reap
+  section: coverage
+  date: "2025-11-15"
+  title: "Cerebras Releases MiniMax-M2-REAP-162B-A10B: A Memory Efficient Version of MiniMax-M2 for Long Context Coding Agents"
+  source: "MarkTechPost"
+  note: "A model compressed with REAP, our expert pruning method."
+  links:
+    - { label: "Read", url: "https://www.marktechpost.com/2025/11/15/cerebras-releases-minimax-m2-reap-162b-a10b-a-memory-efficient-version-of-minimax-m2-for-long-context-coding-agents/" }
+
+- id: cognition-swe-grep
+  section: coverage
+  date: "2025-10-16"
+  title: "Introducing SWE-grep and SWE-grep-mini: RL for Multi-Turn, Fast Context Retrieval"
+  source: "Cognition"
+  note: "Reports SWE-grep-mini at over 2,800 tokens/s and SWE-grep at over 650 tokens/s on Cerebras."
+  links:
+    - { label: "Read", url: "https://cognition.com/blog/swe-grep#data-and-evals" }
+
+- id: simon-willison-gpt-oss
+  section: coverage
+  date: "2025-08-05"
+  title: "OpenAI’s new open weight (Apache 2) models are really good"
+  source: "Simon Willison"
+  note: "Tried gpt-oss-120B on Cerebras first and saw between 2,000 and 4,000 tokens/s."
+  links:
+    - { label: "Read", url: "https://simonwillison.net/2025/Aug/5/gpt-oss/" }
+
+- id: forbes-405b
+  section: coverage
+  date: "2024-11-18"
+  title: "Cerebras Now The Fastest LLM Inference Processor; It’s Not Even Close"
+  source: "Forbes, Karl Freund"
+  note: "Llama 3.1 405B at 969 tokens/s."
+  links:
+    - { label: "Read", url: "https://www.forbes.com/sites/karlfreund/2024/11/18/cerebras-now-the-fastest-llm-inference-processor--its-not-even-close/" }
+
+- id: strategic-ai-roadmap
+  section: talk
+  date: "2024-09-18"
+  title: "Building Your Strategic AI Roadmap"
+  source: "Business Summit 2024"
+  note: "Workshop presenter."
+  links:
+    - { label: "Post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7242263390675501057/" }
+
+- id: cerebras-podcast-sparse-llms
+  section: talk
+  date: "2023-05-30"
+  title: "How to Train Sparse Large Language Models"
+  source: "Cerebras podcast"
+  note: "On sparsity in neural network training and our SPDF paper."
+  links:
+    - { label: "Watch", url: "https://www.youtube.com/watch?v=64kCDOC5weY" }

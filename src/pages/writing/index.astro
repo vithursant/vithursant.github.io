@@ -1,0 +1,105 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { byDate, dayLabel, getPosts, getPublications, shortDate } from '../../lib';
+
+const posts = await Promise.all(
+  (await getPosts()).map(async (post) => {
+    const { remarkPluginFrontmatter } = await render(post);
+    return { post, minutes: remarkPluginFrontmatter.minutesRead as number };
+  }),
+);
+const elsewhere = await byDate('elsewhere');
+const publications = await getPublications();
+const pubFor = (id?: string) => publications.find((p) => p.id === id);
+---
+
+<Base
+  title="Writing"
+  description="Technical articles, paper reviews and research notes by Vithursan Thangarasa on continual learning, efficient deep learning and AI systems."
+>
+  <div class="wrap">
+    <header class="page-head">
+      <p class="label">Writing</p>
+      <h1>Articles and research notes</h1>
+      <p class="lede">
+        Paper reviews, talks and notes on machine learning research, here and on the Cerebras blog. Subscribe by{' '}
+        <a href="/feed.xml">RSS</a>.
+      </p>
+    </header>
+
+    <section class="band" aria-labelledby="archive">
+      <h2 class="label" id="archive">Archive</h2>
+      <div class="band-body">
+        <label class="no-js-hide" style="display: grid; gap: var(--s-1); max-width: 24rem; margin-bottom: var(--s-6)">
+          <span class="label">Search</span>
+          <input class="field" type="search" id="post-q" placeholder="Title, topic or tag" autocomplete="off" />
+        </label>
+        <ul class="rows" id="posts">
+          {
+            posts.map(({ post, minutes }) => (
+              <li data-text={[post.data.title, post.data.description, post.data.tags.join(' ')].join(' ').toLowerCase()}>
+                <time class="meta" datetime={post.data.pubDate.toISOString().slice(0, 10)}>{shortDate(post.data.pubDate)}</time>
+                <div>
+                  <h3 class="row-title"><a href={`/${post.id}/`}>{post.data.title}</a></h3>
+                  <p class="row-sub">{post.data.description}</p>
+                  <p class="meta" style="margin-top: var(--s-2)">
+                    {minutes} min read{post.data.tags.length > 0 && ` · ${post.data.tags.join(' · ')}`}
+                  </p>
+                </div>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="muted" id="post-empty" hidden>No articles match that search.</p>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="elsewhere">
+      <h2 class="label" id="elsewhere">On the Cerebras blog</h2>
+      <div class="band-body">
+        <ul class="rows">
+          {
+            elsewhere.map((item) => {
+              const pub = pubFor(item.data.publication);
+              return (
+                <li>
+                  <time class="meta" datetime={item.data.date}>{dayLabel(item.data.date, true)}</time>
+                  <div>
+                    <h3 class="row-title"><a href={item.data.url} rel="noopener">{item.data.title}</a></h3>
+                    {item.data.note && <p class="row-sub">{item.data.note}</p>}
+                    {pub && (
+                      <p class="meta" style="margin-top: var(--s-2)">
+                        <a href={`/publications/#${pub.id}`}>Related paper</a>
+                      </p>
+                    )}
+                  </div>
+                </li>
+              );
+            })
+          }
+        </ul>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<script is:inline>
+  (function () {
+    var q = document.getElementById('post-q');
+    var items = Array.prototype.slice.call(document.querySelectorAll('#posts > li'));
+    var empty = document.getElementById('post-empty');
+    q.addEventListener('input', function () {
+      var words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      var shown = 0;
+      items.forEach(function (item) {
+        var ok = words.every(function (w) {
+          return item.dataset.text.indexOf(w) !== -1;
+        });
+        item.hidden = !ok;
+        if (ok) shown++;
+      });
+      empty.hidden = shown !== 0;
+    });
+  })();
+</script>

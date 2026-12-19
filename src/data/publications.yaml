@@ -1,0 +1,602 @@
+# Publications. One entry per paper; the site sorts them by `date` (newest first).
+# See README.md → "Add a publication" for the field reference.
+
+- id: "exstill-technical-report"
+  title: "Exstill: The Most Efficient Single-Chip Processor for the Next Token"
+  authors: ["Valavan Manohararajah", "Vithursan Thangarasa"]
+  year: 2026
+  date: "2026-11"
+  venue: "Technical report"
+  venueShort: "arXiv"
+  type: "report"
+  topics: ["co-design", "efficient-inference"]
+  selected: true
+  summary: "A co-design approach that optimizes silicon and model together to bring token generation close to its arithmetic energy floor, and then lowers the floor itself."
+  links:
+    arxiv: "https://arxiv.org/abs/2611.18859"
+  bibtex: |
+    @article{manohararajah2026exstill,
+      title={Exstill: The Most Efficient Single-Chip Processor for the Next Token},
+      author={Valavan Manohararajah and Vithursan Thangarasa},
+      journal={arXiv preprint arXiv:2611.18859},
+      year={2026}
+    }
+
+- id: "dream-s"
+  title: "DREAM-S: Speculative Decoding with Searchable Drafting and Target-Aware Refinement for Multimodal Generation"
+  authors: ["Zining Liu", "Yunhai Hu", "Tianhua Xia", "Bo Bao", "Eric Sather", "Vithursan Thangarasa", "Sai Qian Zhang"]
+  year: 2026
+  date: "2026-07b"
+  venue: "Annual Meeting of the Association for Computational Linguistics"
+  venueShort: "ACL"
+  type: "conference"
+  topics: ["speculative-decoding", "multimodal"]
+  summary: "A speculative decoding framework for vision-language models that uses neural architecture search with target-aware supernet training to find the draft architecture and its interaction with the target model."
+  links:
+    paper: "https://doi.org/10.18653/v1/2026.acl-long.2177"
+    arxiv: "https://arxiv.org/abs/2606.00535"
+  bibtex: |
+    @inproceedings{liu2026dreams,
+      title={DREAM-S: Speculative Decoding with Searchable Drafting and Target-Aware Refinement for Multimodal Generation},
+      author={Zining Liu and Yunhai Hu and Tianhua Xia and Bo Bao and Eric Sather and Vithursan Thangarasa and Sai Qian Zhang},
+      booktitle={Annual Meeting of the Association for Computational Linguistics (ACL)},
+      year={2026}
+    }
+
+- id: "dream-r"
+  title: "DREAM-R: Multimodal Speculative Reasoning with RL-Based Refined Drafting, Precise Verification, and Fully Parallel Execution"
+  authors: ["Yunhai Hu", "Zining Liu", "Xiangyang Yin", "Tianhua Xia", "Bo Bao", "Eric Sather", "Vithursan Thangarasa", "Sai Qian Zhang"]
+  year: 2026
+  date: "2026-07a"
+  venue: "International Conference on Machine Learning"
+  venueShort: "ICML"
+  type: "conference"
+  topics: ["speculative-decoding", "multimodal"]
+  summary: "Improves speculative reasoning in large multimodal models with a reinforcement-learning objective that trains draft models to produce reasoning steps that are faithful to the target and concise."
+  links:
+    paper: "https://proceedings.mlr.press/v306/hu26ai.html"
+    arxiv: "https://arxiv.org/abs/2605.28678"
+  bibtex: |
+    @inproceedings{hu2026dreamr,
+      title={DREAM-R: Multimodal Speculative Reasoning with RL-Based Refined Drafting, Precise Verification, and Fully Parallel Execution},
+      author={Yunhai Hu and Zining Liu and Xiangyang Yin and Tianhua Xia and Bo Bao and Eric Sather and Vithursan Thangarasa and Sai Qian Zhang},
+      booktitle={International Conference on Machine Learning (ICML)},
+      year={2026}
+    }
+
+- id: "codequant"
+  title: "CodeQuant: Unified Clustering and Quantization for Enhanced Outlier Smoothing in Low-Precision Mixture-of-Experts"
+  authors: ["Xiangyang Yin", "Xingyu Liu", "Tianhua Xia", "Bo Bao", "Vithursan Thangarasa", "Valavan Manohararajah", "Eric Sather", "Sai Qian Zhang"]
+  year: 2026
+  date: "2026-04b"
+  venue: "International Conference on Learning Representations"
+  venueShort: "ICLR"
+  type: "conference"
+  topics: ["compression", "co-design"]
+  summary: "Unifies clustering and quantization to smooth outliers in low-precision, post-training-quantized Mixture-of-Experts models."
+  links:
+    paper: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/adb02256990eb4369268d554fbfc287f-Abstract-Conference.html"
+    arxiv: "https://arxiv.org/abs/2604.10496"
+  bibtex: |
+    @inproceedings{yin2026codequant,
+      title={CodeQuant: Unified Clustering and Quantization for Enhanced Outlier Smoothing in Low-Precision Mixture-of-Experts},
+      author={Xiangyang Yin and Xingyu Liu and Tianhua Xia and Bo Bao and Vithursan Thangarasa and Valavan Manohararajah and Eric Sather and Sai Qian Zhang},
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2026}
+    }
+
+- id: "reap"
+  title: "REAP the Experts: Why Pruning Prevails for One-Shot MoE compression"
+  authors: ["Mike Lasby", "Ivan Lazarevich", "Nish Sinnadurai", "Sean Lie", "Yani Ioannou", "Vithursan Thangarasa"]
+  year: 2026
+  date: "2026-04a"
+  venue: "International Conference on Learning Representations"
+  venueShort: "ICLR"
+  type: "conference"
+  topics: ["compression"]
+  selected: true
+  summary: "Shows that expert pruning beats expert merging on generative tasks, and introduces a router-weighted expert activation criterion for one-shot compression of Mixture-of-Experts models."
+  links:
+    paper: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ed93b2b5722acc2341d421b8916404a1-Abstract-Conference.html"
+    arxiv: "https://arxiv.org/abs/2510.13999"
+    code: "https://github.com/CerebrasResearch/reap"
+    post: "https://www.cerebras.ai/blog/reap"
+  bibtex: |
+    @inproceedings{lasby2026reap,
+      title={REAP the Experts: Why Pruning Prevails for One-Shot MoE compression},
+      author={Mike Lasby and Ivan Lazarevich and Nish Sinnadurai and Sean Lie and Yani Ioannou and Vithursan Thangarasa},
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2026}
+    }
+
+- id: "tapout"
+  title: "TapOut: A Bandit-Based Approach to Dynamic Speculative Decoding"
+  authors: ["Aditya Sridhar", "Nish Sinnadurai", "Sean Lie", "Vithursan Thangarasa"]
+  year: 2025
+  date: "2025-11a"
+  venue: "arXiv preprint"
+  venueShort: "arXiv"
+  type: "preprint"
+  topics: ["speculative-decoding"]
+  summary: "An online, training-free bandit method that decides how many tokens to draft in dynamic speculative decoding, replacing hand-tuned thresholds."
+  links:
+    arxiv: "https://arxiv.org/abs/2511.02017"
+  bibtex: |
+    @article{sridhar2025tapout,
+      title={TapOut: A Bandit-Based Approach to Dynamic Speculative Decoding},
+      author={Aditya Sridhar and Nish Sinnadurai and Sean Lie and Vithursan Thangarasa},
+      journal={arXiv preprint arXiv:2511.02017},
+      year={2025}
+    }
+
+- id: "dream"
+  title: "DREAM: Drafting with Refined Target Features and Entropy-Adaptive Cross-Attention Fusion for Multimodal Speculative Decoding"
+  authors: ["Yunhai Hu", "Tianhua Xia", "Zining Liu", "Rahul Raman", "Xingyu Liu", "Bo Bao", "Eric Sather", "Vithursan Thangarasa", "Sai Qian Zhang"]
+  year: 2025
+  date: "2025-12"
+  venue: "Conference on Neural Information Processing Systems"
+  venueShort: "NeurIPS"
+  type: "conference"
+  topics: ["speculative-decoding", "multimodal"]
+  summary: "Speculative decoding for vision-language models that injects target-model features into the drafter through cross-attention, selects features by attention entropy and compresses visual tokens."
+  links:
+    paper: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f4fa321568853648f6bac184320a5f84-Abstract-Conference.html"
+    arxiv: "https://arxiv.org/abs/2505.19201"
+  bibtex: |
+    @inproceedings{hu2025dream,
+      title={DREAM: Drafting with Refined Target Features and Entropy-Adaptive Cross-Attention Fusion for Multimodal Speculative Decoding},
+      author={Yunhai Hu and Tianhua Xia and Zining Liu and Rahul Raman and Xingyu Liu and Bo Bao and Eric Sather and Vithursan Thangarasa and Sai Qian Zhang},
+      booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+      year={2025}
+    }
+
+- id: "massv"
+  title: "MASSV: Multimodal Adaptation and Self-Data Distillation for Speculative Decoding of Vision-Language Models"
+  authors: ["Mugilan Ganesan", "Shane Segal", "Ankur Aggarwal", "Nish Sinnadurai", "Sean Lie", "Vithursan Thangarasa"]
+  year: 2025
+  date: "2025-11b"
+  venue: "Conference on Empirical Methods in Natural Language Processing"
+  venueShort: "EMNLP"
+  venueNote: "Findings"
+  type: "conference"
+  topics: ["speculative-decoding", "multimodal", "compression"]
+  selected: true
+  summary: "Adapts small language models into multimodal drafters for vision-language models and aligns them with the target through self-data distillation."
+  links:
+    paper: "https://doi.org/10.18653/v1/2025.findings-emnlp.656"
+    arxiv: "https://arxiv.org/abs/2505.10526"
+  bibtex: |
+    @inproceedings{ganesan2025massv,
+      title={MASSV: Multimodal Adaptation and Self-Data Distillation for Speculative Decoding of Vision-Language Models},
+      author={Mugilan Ganesan and Shane Segal and Ankur Aggarwal and Nish Sinnadurai and Sean Lie and Vithursan Thangarasa},
+      booktitle={Findings of the Association for Computational Linguistics: EMNLP 2025},
+      year={2025}
+    }
+
+- id: "self-data-distillation"
+  title: "Self-Data Distillation for Recovering Quality in Pruned Large Language Models"
+  authors: ["Vithursan Thangarasa", "Ganesh Venkatesh", "Mike Lasby", "Nish Sinnadurai", "Sean Lie"]
+  year: 2025
+  date: "2025-05a"
+  venue: "Conference on Machine Learning and Systems"
+  venueShort: "MLSys"
+  type: "conference"
+  topics: ["compression"]
+  selected: true
+  summary: "Recovers the quality lost to structured pruning by fine-tuning on a dataset distilled from the original, unpruned model, which preserves more of its knowledge than standard supervised fine-tuning."
+  links:
+    arxiv: "https://arxiv.org/abs/2410.09982"
+  bibtex: |
+    @inproceedings{thangarasa2025selfdata,
+      title={Self-Data Distillation for Recovering Quality in Pruned Large Language Models},
+      author={Vithursan Thangarasa and Ganesh Venkatesh and Mike Lasby and Nish Sinnadurai and Sean Lie},
+      booktitle={Proceedings of Machine Learning and Systems (MLSys)},
+      year={2025}
+    }
+
+- id: "sd2"
+  title: "SD²: Self-Distilled Sparse Drafters"
+  authors: ["Mike Lasby", "Nish Sinnadurai", "Valavan Manohararajah", "Sean Lie", "Yani Ioannou", "Vithursan Thangarasa"]
+  year: 2025
+  date: "2025-04"
+  venue: "arXiv preprint"
+  venueShort: "arXiv"
+  type: "preprint"
+  topics: ["speculative-decoding", "compression"]
+  summary: "Combines self-data distillation with fine-grained weight sparsity to produce efficient, well-aligned draft models for speculative decoding."
+  links:
+    arxiv: "https://arxiv.org/abs/2504.08838"
+  bibtex: |
+    @article{lasby2025sd2,
+      title={SD$^2$: Self-Distilled Sparse Drafters},
+      author={Mike Lasby and Nish Sinnadurai and Valavan Manohararajah and Sean Lie and Yani Ioannou and Vithursan Thangarasa},
+      journal={arXiv preprint arXiv:2504.08838},
+      year={2025}
+    }
+
+- id: "ailuminate-v1"
+  title: "AILuminate: Introducing v1.0 of the AI Risk and Reliability Benchmark from MLCommons"
+  authors: ["Shaona Ghosh", "…", "Vithursan Thangarasa", "…", "Joaquin Vanschoren"]
+  authorsNote: "102 authors"
+  year: 2025
+  date: "2025-02"
+  venue: "arXiv preprint"
+  venueShort: "arXiv"
+  type: "preprint"
+  topics: ["evaluation"]
+  summary: "The MLCommons AI Risk and Reliability working group’s benchmark for assessing the safety of general-purpose AI systems."
+  links:
+    arxiv: "https://arxiv.org/abs/2503.05731"
+  bibtex: |
+    @article{ghosh2025ailuminate,
+      title={AILuminate: Introducing v1.0 of the AI Risk and Reliability Benchmark from MLCommons},
+      author={Ghosh, Shaona and others},
+      journal={arXiv preprint arXiv:2503.05731},
+      year={2025}
+    }
+
+- id: "mediswift"
+  title: "MediSwift: Efficient Sparse Pre-trained Biomedical Language Models"
+  authors: ["Vithursan Thangarasa", "Mahmoud Salem", "Shreyas Saxena", "Kevin Leong", "Joel Hestness", "Sean Lie"]
+  year: 2024
+  date: "2024-08"
+  venue: "Findings of the Association for Computational Linguistics"
+  venueShort: "ACL"
+  venueNote: "Findings"
+  type: "conference"
+  topics: ["efficient-training", "compression"]
+  summary: "A suite of biomedical language models pre-trained with up to 75% weight sparsity, cutting training compute while staying competitive after dense fine-tuning."
+  links:
+    paper: "https://aclanthology.org/2024.findings-acl.14.pdf"
+    arxiv: "https://arxiv.org/abs/2403.00952"
+  bibtex: |
+    @inproceedings{thangarasa2024mediswift,
+      title={MediSwift: Efficient Sparse Pre-trained Biomedical Language Models},
+      author={Thangarasa, Vithursan and
+              Salem, Mahmoud and
+              Saxena, Shreyas and
+              Leong, Chen-Yu and
+              Hestness, Joel and
+              Lie, Sean},
+      booktitle={Findings of the Association for Computational Linguistics: ACL 2024},
+      pages={214--230},
+      year={2024},
+      doi={10.18653/v1/2024.findings-acl.14},
+      url={https://aclanthology.org/2024.findings-acl.14}
+      }
+
+
+- id: "sparse-ift"
+  title: "Sparse-IFT: Sparse Iso-FLOP Transformations for Maximizing Training Efficiency"
+  authors: ["Vithursan Thangarasa", "Shreyas Saxena", "Abhay Gupta", "Sean Lie"]
+  equalContribution: ["Vithursan Thangarasa", "Shreyas Saxena"]
+  year: 2024
+  date: "2024-07"
+  venue: "International Conference on Machine Learning"
+  venueShort: "ICML"
+  type: "conference"
+  topics: ["efficient-training", "compression"]
+  selected: true
+  summary: "A family of drop-in sparse transformations that replace dense layers and raise accuracy at the same FLOP budget, controlled by a single sparsity hyperparameter."
+  links:
+    paper: "https://proceedings.mlr.press/v235/thangarasa24a.html"
+    arxiv: "https://arxiv.org/abs/2303.11525"
+    code: "https://github.com/CerebrasResearch/Sparse-IFT"
+    post: "https://www.cerebras.ai/blog/can-sparsity-make-ai-models-more-accurate"
+  bibtex: |
+    @inproceedings{thangarasa2024sparseift,
+      title={Sparse-IFT: Sparse Iso-FLOP Transformations for Maximizing Training Efficiency},
+      author={Thangarasa, Vithursan and
+              Saxena, Shreyas and
+              Gupta, Abhay and
+              Lie, Sean},
+      booktitle={Proceedings of the 41st International Conference on Machine Learning},
+      series={Proceedings of Machine Learning Research},
+      volume={235},
+      pages={47997--48018},
+      year={2024},
+      url={https://proceedings.mlr.press/v235/thangarasa24a.html}
+      }
+
+
+- id: "ai-safety-benchmark-v05"
+  title: "Introducing v0.5 of the AI Safety Benchmark from MLCommons"
+  authors: ["Bertie Vidgen", "…", "Vithursan Thangarasa", "…", "Joaquin Vanschoren"]
+  authorsNote: "100 authors"
+  year: 2024
+  date: "2024-04"
+  venue: "arXiv preprint"
+  venueShort: "arXiv"
+  type: "preprint"
+  topics: ["evaluation"]
+  summary: "The first proof-of-concept release of the MLCommons AI Safety Benchmark."
+  links:
+    arxiv: "https://arxiv.org/abs/2404.12241"
+  bibtex: |
+    @article{vidgen2024aisafety,
+      title={Introducing v0.5 of the AI Safety Benchmark from MLCommons},
+      author={Vidgen, Bertie and others},
+      journal={arXiv preprint arXiv:2404.12241},
+      year={2024}
+    }
+
+- id: "sparse-ift-workshop"
+  title: "Sparse-IFT: Sparse Iso-FLOP Transformations (earlier version)"
+  authors: ["Vithursan Thangarasa", "Shreyas Saxena", "Abhay Gupta", "Sean Lie"]
+  equalContribution: ["Vithursan Thangarasa", "Shreyas Saxena"]
+  year: 2023
+  date: "2023-12"
+  venue: "NeurIPS Workshop on Advancing Neural Network Training (WANT)"
+  venueShort: "NeurIPS"
+  type: "workshop"
+  topics: ["efficient-training", "compression"]
+  note: "Earlier version of the ICML 2024 paper."
+  links:
+    paper: "https://openreview.net/forum?id=iP4WcJ4EX0"
+  bibtex: |
+    @inproceedings{thangarasa2023sparse,
+      title={Sparse Iso-FLOP Transformations for Maximizing Training Efficiency},
+      author={Thangarasa, Vithursan and
+              Saxena, Shreyas and
+              Gupta, Abhay and
+              Lie, Sean},
+      booktitle={Workshop on Advancing Neural Network Training: Computational Efficiency, Scalability, and Resource Optimization (WANT@NeurIPS 2023)},
+      year={2023},
+      url={https://openreview.net/forum?id=iP4WcJ4EX0}
+      }
+
+- id: "spdf"
+  title: "SPDF: Sparse Pre-training and Dense Fine-tuning for Large Language Models"
+  authors: ["Vithursan Thangarasa", "Abhay Gupta", "William Marshall", "Tianda Li", "Kevin Leong", "Dennis DeCoste", "Sean Lie", "Shreyas Saxena"]
+  year: 2023
+  date: "2023-08"
+  venue: "Conference on Uncertainty in Artificial Intelligence"
+  venueShort: "UAI"
+  type: "conference"
+  topics: ["efficient-training", "compression"]
+  selected: true
+  summary: "Pre-trains GPT-style language models with unstructured weight sparsity, then fine-tunes them densely to recover downstream quality at a fraction of the pre-training compute."
+  links:
+    paper: "https://proceedings.mlr.press/v216/thangarasa23a.html"
+    arxiv: "https://arxiv.org/abs/2303.10464"
+    post: "https://www.cerebras.ai/blog/accelerating-large-gpt-training-with-sparse-pre-training-and-dense-fine-tuning"
+    video: "https://www.youtube.com/watch?v=64kCDOC5weY"
+  bibtex: |
+    @inproceedings{thangarasa2023spdf,
+      title={SPDF: Sparse Pre-training and Dense Fine-tuning for Large Language Models},
+      author={Thangarasa, Vithursan and
+              Gupta, Abhay and
+              Marshall, William and
+              Li, Tianda and
+              Leong, Kevin and
+              DeCoste, Dennis and
+              Lie, Sean and
+              Saxena, Shreyas},
+      booktitle={Conference on Uncertainty in Artificial Intelligence},
+      year={2023},
+      url={https://openreview.net/forum?id=BywV1Cris4}
+      }
+
+- id: "revbifpn"
+  title: "RevBiFPN: The Fully Reversible Bidirectional Feature Pyramid Network"
+  authors: ["Vitaliy Chiley", "Vithursan Thangarasa", "Abhay Gupta", "Anshul Samar", "Joel Hestness", "Dennis DeCoste"]
+  year: 2023
+  date: "2023-06"
+  venue: "Conference on Machine Learning and Systems"
+  venueShort: "MLSys"
+  type: "conference"
+  topics: ["efficient-training", "vision"]
+  summary: "A fully reversible bidirectional feature pyramid network, so multi-scale vision backbones can be trained without storing most activations."
+  links:
+    arxiv: "https://arxiv.org/abs/2206.14098"
+    code: "https://github.com/CerebrasResearch/RevBiFPN"
+  bibtex: |
+    @inproceedings{mlsysRevBiFPN2023,
+      author={Vitaliy Chiley and
+              Thangarasa, Vithursan and
+              Gupta, Abhay and
+              Samar, Anshul and
+              Hestness, Joel and
+              DeCoste, Dennis},
+      title={RevBiFPN: The Fully Reversible Bidirectional Feature Pyramid Network},
+      booktitle={Conference on Machine Learning and Systems (MLSys)},
+      year={2023},
+      }
+
+- id: "spdf-workshop"
+  title: "SPDF: Sparse Pre-training and Dense Fine-tuning for Large Language Models (earlier version)"
+  authors: ["Vithursan Thangarasa", "Abhay Gupta", "William Marshall", "Tianda Li", "Kevin Leong", "Dennis DeCoste", "Sean Lie"]
+  year: 2023
+  date: "2023-05"
+  venue: "ICLR Workshop on Sparsity in Neural Networks"
+  venueShort: "ICLR"
+  type: "workshop"
+  topics: ["efficient-training", "compression"]
+  note: "Earlier version of the UAI 2023 paper."
+  links:
+    arxiv: "https://arxiv.org/abs/2303.10464v1"
+    poster: "https://drive.google.com/file/d/1NwLZmelQtYqxEXTBzsnMDLuzsussHF6v/view"
+  bibtex: |
+    @inproceedings{thangarasa2023spdfworkshop,
+    title={SPDF: Sparse Pre-training and Dense Fine-tuning for Large Language Models},
+    author={Thangarasa, Vithursan and
+            Gupta, Abhay and
+            Marshall, William and
+            Li, Tianda and
+            Leong, Kevin and
+            DeCoste, Dennis and
+            Lie, Sean and
+            Saxena, Shreyas},
+    booktitle={ICLR Workshop on Sparsity in Neural Networks},
+    year={2023},
+    }
+
+- id: "revbifpn-workshop"
+  title: "RevBiFPN: The Fully Reversible Bidirectional Feature Pyramid Network (earlier version)"
+  authors: ["Vitaliy Chiley", "Vithursan Thangarasa", "Abhay Gupta", "Anshul Samar", "Joel Hestness", "Dennis DeCoste"]
+  year: 2022
+  date: "2022-07"
+  venue: "ICML Workshop on Hardware-Aware Efficient Training (HAET)"
+  venueShort: "ICML"
+  type: "workshop"
+  topics: ["efficient-training", "vision"]
+  note: "Earlier version of the MLSys 2023 paper."
+  links:
+    paper: "https://www.dropbox.com/s/wrp8n9f8j2okrfv/RevBiFPN.pdf?dl=0"
+    video: "https://www.youtube.com/watch?v=b_SQrw_dR6k"
+  bibtex: |
+    @inproceedings{haetRevBiFPN2022,
+      author={Chiley, Vitaliy and
+              Thangarasa, Vithursan and
+              Gupta, Abhay and
+              Samar, Anshul and
+              Hestness, Joel and
+              DeCoste, Dennis},
+      title={RevBiFPN: The Fully Reversible Bidirectional Feature Pyramid Network},
+      booktitle={ICML Workshop on Hardware Aware Efficient Training (HAET)},
+      year={2022},
+      }
+
+- id: "reversible-3d-unet"
+  title: "Memory Efficient 3D U-Net with Reversible Mobile Inverted Bottlenecks for Brain Tumor Segmentation"
+  authors: ["Mihir Pendse", "Vithursan Thangarasa", "Vitaliy Chiley", "Ryan Holmdahl", "Joel Hestness", "Dennis DeCoste"]
+  year: 2021
+  date: "2021-03"
+  venue: "MICCAI Brain Lesion Workshop (BrainLes)"
+  venueShort: "MICCAI"
+  type: "workshop"
+  topics: ["efficient-training", "vision"]
+  summary: "Reversible mobile inverted bottleneck blocks that reduce activation memory when training 3D U-Nets for brain tumor segmentation."
+  links:
+    paper: "https://link.springer.com/chapter/10.1007/978-3-030-72087-2_34"
+    arxiv: "https://arxiv.org/abs/2104.09648"
+  bibtex: |
+    @inproceedings{miccaiThangarasa21,
+      author={Pendse, Mihir and
+              Thangarasa, Vithursan and
+              Chiley, Vitaliy and
+              Holmdahl, Ryan and
+              Hestness, Joel and
+              DeCoste, Dennis},
+      title={Memory Efficient 3D U-Net with Reversible Mobile Inverted Bottlenecks for Brain Tumor Segmentation},
+      booktitle="Brainlesion: Glioma, Multiple Sclerosis, Stroke and Traumatic Brain Injuries",
+      year={2021},
+      }
+
+- id: "dhp-continual-learning"
+  title: "Enabling Continual Learning with Differentiable Hebbian Plasticity"
+  authors: ["Vithursan Thangarasa", "Thomas Miconi", "Graham W. Taylor"]
+  year: 2020
+  date: "2020-07"
+  venue: "International Joint Conference on Neural Networks"
+  venueShort: "IJCNN"
+  type: "conference"
+  topics: ["continual-learning"]
+  summary: "Adds a fast-learning Hebbian plastic component to the softmax layer so a network retains earlier tasks, mitigating catastrophic forgetting."
+  links:
+    arxiv: "https://arxiv.org/abs/2006.16558"
+  bibtex: |
+    @inproceedings{ijcnnThangarasa20,
+      author={Vithursan Thangarasa and
+              Thomas Miconi and
+              Graham W. Taylor},
+      title={Enabling Continual Learning with Differentiable Hebbian Plasticity},
+      booktitle={2020 International Joint Conference on Neural Networks, {IJCNN}},
+      year={2020}
+    }
+
+- id: "reversible-fixup"
+  title: "Reversible Fixup Networks for Memory-Efficient Training"
+  authors: ["Vithursan Thangarasa", "Chuang-Yung Tsai", "Graham W. Taylor", "Urs Köster"]
+  year: 2019
+  date: "2019-12"
+  venue: "NeurIPS Workshop on Systems for ML"
+  venueShort: "NeurIPS"
+  type: "workshop"
+  topics: ["efficient-training"]
+  summary: "Reversible residual networks with Fixup initialization, for memory-efficient training without normalization layers."
+  links:
+    paper: "http://learningsys.org/neurips19/assets/papers/42_CameraReadySubmission_neurips_2019.pdf"
+    poster: "https://drive.google.com/file/d/1VybdV7sV42dJjQbXsWVZ8SniS1iJoBsX/view?usp=sharing"
+  bibtex: |
+    @inproceedings{Thangarasa2019RevUp,
+      title={Reversible Fixup Networks for Memory-Efficient Training},
+      author={Thangarasa, Vithursan and
+            Tsai, Chuang-Yung and
+            Taylor, Graham W and
+            Köster, Urs},
+      booktitle={Neural Information Processing Systems (NeurIPS): Systems for ML (MLSys) Workshop},
+      year={2019},
+      url={http://learningsys.org/neurips19/assets/papers/42_CameraReadySubmission_neurips_2019.pdf},
+    }
+
+- id: "masc-thesis"
+  title: "Differentiable Hebbian Consolidation for Continual Lifelong Learning"
+  authors: ["Vithursan Thangarasa"]
+  year: 2019
+  date: "2019-09"
+  venue: "Master’s thesis, University of Guelph"
+  venueShort: "Thesis"
+  type: "thesis"
+  topics: ["continual-learning"]
+  links:
+    paper: "https://atrium.lib.uoguelph.ca/xmlui/bitstream/handle/10214/17440/Thangarasa_Vithursan_201909_MASc.pdf?sequence=5&isAllowed=y"
+    project: "https://atrium.lib.uoguelph.ca/xmlui/handle/10214/17440"
+  bibtex: |
+    @inproceedings{Thangarasa2019Thesis,
+      title={Differentiable Hebbian Consolidation for Continual Lifelong Learning},
+      author={Thangarasa, Vithursan},
+      year={2019},
+      url={https://atrium.lib.uoguelph.ca/xmlui/handle/10214/17440},
+    }
+
+
+- id: "dhp-workshop"
+  title: "Differentiable Hebbian Plasticity for Continual Learning (earlier version)"
+  authors: ["Vithursan Thangarasa", "Thomas Miconi", "Graham W. Taylor"]
+  year: 2019
+  date: "2019-06"
+  venue: "ICML Workshop on Adaptive and Multitask Learning (AMTL)"
+  venueShort: "ICML"
+  type: "workshop"
+  topics: ["continual-learning"]
+  note: "Earlier version of the IJCNN 2020 paper."
+  links:
+    paper: "https://openreview.net/pdf?id=r1x-E5Ss34"
+    poster: "https://drive.google.com/file/d/12PYcMe0ehVeogz0peUEQsjO-EyMpdrc1/view?usp=sharing"
+    post: "/dhp-softmax/"
+  bibtex: |
+    @inproceedings{Thangarasa2019DHPforCL,
+      title={Differentiable Hebbian Plasticity for Continual Learning},
+      author={Thangarasa, Vithursan and
+              Miconi, Thomas and
+              Taylor, Graham W},
+      booktitle={International Conference on Machine Learning (ICML):
+                   Adaptive and Multitask Learning (AMTL) Workshop},
+      year={2019},
+      url={https://openreview.net/forum?id=r1x-E5Ss34},
+    }
+
+- id: "spl-advise"
+  title: "Self-Paced Learning with Adaptive Deep Visual Embeddings"
+  authors: ["Vithursan Thangarasa", "Graham W. Taylor"]
+  year: 2018
+  date: "2018-09"
+  venue: "British Machine Vision Conference"
+  venueShort: "BMVC"
+  type: "conference"
+  topics: ["efficient-training", "vision"]
+  summary: "Extends self-paced learning with diversity, using an adaptive deep embedding to build the training curriculum."
+  links:
+    paper: "http://bmvc2018.org/contents/papers/1033.pdf"
+    arxiv: "https://arxiv.org/abs/1807.09200"
+    code: "https://github.com/vithursant/SPL-ADVisE"
+  bibtex: |
+    @inproceedings{Thangarasa2018SelfPacedLW,
+      title={Self-Paced Learning with Adaptive Deep Visual Embeddings},
+      author={Thangarasa, Vithursan and
+              Taylor, Graham W},
+      booktitle={British Machine Vision Conference (BMVC)},
+      year={2018},
+      url={http://bmvc2018.org/contents/papers/1033.pdf},
+    }

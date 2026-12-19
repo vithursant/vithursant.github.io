@@ -1,0 +1,83 @@
+# Open-source projects, grouped by `area` in the order they first appear.
+# `publication` is the `id` of an entry in publications.yaml (optional).
+- id: reap
+  name: REAP
+  area: Research
+  description: Router-weighted Expert Activation Pruning for one-shot compression of Mixture-of-Experts models. Official implementation, maintained by Cerebras Research.
+  repo: https://github.com/CerebrasResearch/reap
+  publication: reap
+  highlights: [PyTorch, Mixture-of-Experts, pruning]
+
+- id: sparse-ift
+  name: Sparse-IFT
+  area: Research
+  description: Official implementation of Sparse Iso-FLOP Transformations, with CIFAR-100 and ImageNet experiments using dynamic sparse training (RigL).
+  repo: https://github.com/CerebrasResearch/Sparse-IFT
+  publication: sparse-ift
+  highlights: [PyTorch, dynamic sparsity]
+
+- id: revbifpn
+  name: RevBiFPN
+  area: Research
+  description: Fully reversible bidirectional feature pyramid network for memory-efficient training of vision backbones.
+  repo: https://github.com/CerebrasResearch/RevBiFPN
+  publication: revbifpn
+  highlights: [PyTorch, reversible networks]
+
+- id: spl-advise
+  name: SPL-ADVisE
+  area: Research
+  description: Self-paced learning with adaptive deep visual embeddings. An adaptive curriculum that extends self-paced learning with diversity, evaluated on MNIST, FashionMNIST, CIFAR-10 and CIFAR-100.
+  repo: https://github.com/vithursant/SPL-ADVisE
+  publication: spl-advise
+  highlights: [PyTorch, curriculum learning]
+
+- id: magnet-loss
+  name: Magnet Loss for Deep Metric Learning
+  area: Research
+  description: PyTorch implementation of the Magnet Loss from “Metric Learning with Adaptive Density Discrimination” (Rippel et al., ICLR 2016).
+  repo: https://github.com/vithursant/MagnetLoss-PyTorch
+  highlights: [PyTorch, metric learning]
+
+- id: vae-gumbel-softmax
+  name: VAE with Gumbel-Softmax
+  area: Research
+  description: TensorFlow implementation of a variational autoencoder with the Gumbel-Softmax (Concrete) distribution for discrete latent variables.
+  repo: https://github.com/vithursant/VAE-Gumbel-Softmax
+  highlights: [TensorFlow, discrete latents]
+
+- id: nanogpt-mlx
+  name: nanoGPT for Apple MLX
+  area: Frameworks
+  description: Port of Andrej Karpathy’s nanoGPT to Apple’s MLX framework.
+  repo: https://github.com/vithursant/nanoGPT_mlx
+  highlights: [MLX, GPT]
+
+- id: simplified-transformers-mlx
+  name: Simplified Transformer Block for Apple MLX
+  area: Frameworks
+  description: MLX implementation of the Simplified Transformer architecture (He & Hofmann, 2023), which removes components from the standard block without hurting training speed.
+  repo: https://github.com/vithursant/SimplifiedTransformers_mlx
+  paper: https://arxiv.org/abs/2311.01906
+  highlights: [MLX, transformers]
+
+- id: terraform-aws-spotgpu
+  name: AWS Spot Instances for Deep Learning
+  area: Infrastructure
+  description: Terraform module that provisions EC2 GPU spot instances for deep learning workloads.
+  repo: https://github.com/vithursant/terraform-aws-spotgpu
+  highlights: [Terraform, AWS]
+
+- id: deep-learning-conda-envs
+  name: Anaconda Environments for Deep Learning
+  area: Infrastructure
+  description: CPU and GPU conda environments for PyTorch, TensorFlow and Theano.
+  repo: https://github.com/vithursant/deep-learning-conda-envs
+  highlights: [conda]
+
+- id: ackermann-quicksort
+  name: Ackermann and Quicksort Experiments
+  area: Miscellaneous
+  description: A comparison of recursion in C and Python using the Ackermann function and Quicksort.
+  repo: https://github.com/vithursant/Ackermann-Quicksort-Experiments
+  highlights: [C, Python]

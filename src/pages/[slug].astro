@@ -1,0 +1,89 @@
+---
+// Articles live at the site root (/continual-learning-overview/), matching the
+// URLs of the original Jekyll site.
+import { render } from 'astro:content';
+import 'katex/dist/katex.min.css';
+import Base from '../layouts/Base.astro';
+import { SITE } from '../consts';
+import { formatDate, getPosts } from '../lib';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post, i) => ({
+    params: { slug: post.id },
+    props: { post, newer: posts[i - 1], older: posts[i + 1] },
+  }));
+}
+
+const { post, newer, older } = Astro.props;
+const { Content, headings, remarkPluginFrontmatter } = await render(post);
+const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
+const iso = post.data.pubDate.toISOString();
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: post.data.title,
+  description: post.data.description,
+  datePublished: iso,
+  dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),
+  author: { '@type': 'Person', name: SITE.name, url: SITE.url },
+  mainEntityOfPage: new URL(`/${post.id}/`, SITE.url).href,
+  keywords: post.data.tags.join(', '),
+};
+---
+
+<Base title={post.data.title} description={post.data.description} type="article" section="/writing/" jsonLd={jsonLd}>
+  <meta slot="head" property="article:published_time" content={iso} />
+  <article class="wrap">
+    <header class="post-head">
+      <p class="meta">
+        <a href="/writing/">Writing</a>{' · '}
+        <time datetime={iso.slice(0, 10)}>{formatDate(post.data.pubDate)}</time>{' · '}
+        {remarkPluginFrontmatter.minutesRead} min read
+      </p>
+      <h1>{post.data.title}</h1>
+      <p class="lede">{post.data.description}</p>
+      {post.data.tags.length > 0 && <p class="meta" style="margin-top: var(--s-4)">{post.data.tags.join(' · ')}</p>}
+    </header>
+
+    <div class="post-layout">
+      <div class="prose">
+        <Content />
+      </div>
+      {
+        toc.length >= 3 && (
+          <nav class="toc" aria-labelledby="toc-title">
+            <p class="label" id="toc-title">Contents</p>
+            <ol>
+              {toc.map((h) => (
+                <li class={`depth-${h.depth}`}>
+                  <a href={`#${h.slug}`}>{h.text}</a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )
+      }
+    </div>
+
+    <nav class="post-foot" aria-label="More articles">
+      <div>
+        {older && (
+          <>
+            <span class="label">Older</span>
+            <a href={`/${older.id}/`}>{older.data.title}</a>
+          </>
+        )}
+      </div>
+      <div>
+        {newer && (
+          <>
+            <span class="label">Newer</span>
+            <a href={`/${newer.id}/`}>{newer.data.title}</a>
+          </>
+        )}
+      </div>
+    </nav>
+  </article>
+</Base>

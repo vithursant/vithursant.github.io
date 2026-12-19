@@ -1,0 +1,181 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../consts';
+import { inFileOrder } from '../lib';
+
+const orgs = await inFileOrder('experience');
+const education = await inFileOrder('education');
+const honours = await inFileOrder('honours');
+
+const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+
+/** "Sept 2019" → months since year 0, or null if it cannot be read. */
+function monthIndex(text?: string): number | null {
+  const match = text?.trim().match(/^([A-Za-z]+)\.?\s+(\d{4})$/);
+  if (!match) return null;
+  const month = MONTHS.indexOf(match[1].slice(0, 3).toLowerCase());
+  return month < 0 ? null : Number(match[2]) * 12 + month;
+}
+
+/** "1 yr 9 mos", counted the way LinkedIn does (both end months included). */
+function duration(start?: string, end?: string): string {
+  const a = monthIndex(start);
+  const b = monthIndex(end);
+  if (a === null || b === null || b < a) return '';
+  const months = b - a + 1;
+  const years = Math.floor(months / 12);
+  const rest = months % 12;
+  return [years ? `${years} yr${years > 1 ? 's' : ''}` : '', rest ? `${rest} mo${rest > 1 ? 's' : ''}` : ''].filter(Boolean).join(' ');
+}
+
+// One entry per role, newest first.
+const entries = orgs
+  .flatMap((org) =>
+    org.data.roles.map((role, i) => {
+      const current = org.data.current && i === 0 && !role.end;
+      const range = role.start ? `${role.start} – ${current ? 'Present' : (role.end ?? '')}`.replace(/ – $/, '') : current ? 'Present' : '';
+      return {
+        org: org.data,
+        role,
+        current,
+        range,
+        span: current ? '' : duration(role.start, role.end),
+        location: role.location ?? org.data.location,
+        sortStart: monthIndex(role.start) ?? 0,
+        sortEnd: current ? Infinity : (monthIndex(role.end) ?? 0),
+      };
+    }),
+  )
+  .sort((a, b) => b.sortStart - a.sortStart || b.sortEnd - a.sortEnd);
+
+const initial = (name: string) => name.replace(/^(The|University of)\s+/i, '').charAt(0).toUpperCase();
+---
+
+<Base
+  title="Experience"
+  description="Professional experience and education of Vithursan Thangarasa: Exstill, Cerebras Systems, Uber AI Labs, Tesla, the Vector Institute and the University of Guelph."
+>
+  <div class="wrap">
+    <header class="page-head">
+      <p class="label">Experience</p>
+      <h1>Work, education and honours</h1>
+      <p class="lede">
+        Research scientist turned founder. I have spent my career on the efficiency of deep learning, from training
+        algorithms to production inference to the hardware underneath.
+      </p>
+      <ul class="inline-links no-print">
+        {SITE.cvPdf && <li><a href={SITE.cvPdf}>Download CV (PDF)</a></li>}
+        <li><button class="text-button no-js-hide" type="button" onclick="window.print()">Print this page</button></li>
+      </ul>
+    </header>
+
+    <section class="band" aria-labelledby="work">
+      <h2 class="label" id="work">Experience</h2>
+      <div class="band-body">
+        <ol class="timeline">
+          {
+            entries.map((e) => (
+              <li class:list={['tl-item', { 'is-current': e.current }]}>
+                <div class="tl-logo">
+                  {e.org.logo ? (
+                    <img src={`/images/logos/${e.org.logo}.png`} alt="" width="56" height="56" loading="lazy" decoding="async" />
+                  ) : (
+                    <span aria-hidden="true">{initial(e.org.org)}</span>
+                  )}
+                </div>
+                <div class="tl-body">
+                  <h3 class="tl-title">{e.role.title}</h3>
+                  <p class="tl-org">
+                    {e.org.url ? <a href={e.org.url} rel="noopener">{e.org.org}</a> : e.org.org}
+                    {e.location && <span class="muted"> · {e.location}</span>}
+                  </p>
+                  {e.range && (
+                    <p class="meta">
+                      {e.range}{e.span && ` · ${e.span}`}
+                    </p>
+                  )}
+                  {e.role.summary && <p class="tl-summary">{e.role.summary}</p>}
+                  {e.role.highlights.length > 0 && (
+                    <ul class="dash-list">
+                      {e.role.highlights.map((h) => <li>{h}</li>)}
+                    </ul>
+                  )}
+                </div>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="education">
+      <h2 class="label" id="education">Education</h2>
+      <div class="band-body">
+        <ol class="timeline">
+          {
+            education.map((e) => (
+              <li class="tl-item">
+                <div class="tl-logo">
+                  {e.data.logo ? (
+                    <img src={`/images/logos/${e.data.logo}.png`} alt="" width="56" height="56" loading="lazy" decoding="async" />
+                  ) : (
+                    <span aria-hidden="true">{initial(e.data.school)}</span>
+                  )}
+                </div>
+                <div class="tl-body">
+                  <h3 class="tl-title">{e.data.degree}</h3>
+                  <p class="tl-org">{e.data.school}</p>
+                  {e.data.year && <p class="meta">{e.data.year}</p>}
+                  <ul class="dash-list">
+                    {e.data.details.map((d) => <li>{d}</li>)}
+                    {e.data.advisor && (
+                      <li>Advisor: {e.data.advisorUrl ? <a href={e.data.advisorUrl} rel="noopener">{e.data.advisor}</a> : e.data.advisor}.</li>
+                    )}
+                    {e.data.thesis && (
+                      <li>Thesis: {e.data.thesisUrl ? <a href={e.data.thesisUrl} rel="noopener">{e.data.thesis}</a> : e.data.thesis}.</li>
+                    )}
+                  </ul>
+                </div>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </section>
+
+    {
+      honours.length > 0 && (
+        <section class="band" aria-labelledby="honours">
+          <h2 class="label" id="honours">Patents and honours</h2>
+          <div class="band-body">
+            <ul class="rows">
+              {
+                honours.map((h) => (
+                  <li>
+                    <span class="meta">{h.data.year ?? (h.data.kind === 'patent' ? 'Patents' : '')}</span>
+                    <span>
+                      {h.data.url ? <a href={h.data.url} rel="noopener">{h.data.title}</a> : h.data.title}
+                      {h.data.detail && <span class="muted"> · {h.data.detail}</span>}
+                    </span>
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+        </section>
+      )
+    }
+
+    <section class="band no-print" aria-labelledby="more">
+      <h2 class="label" id="more">See also</h2>
+      <div class="band-body">
+        <ul class="inline-links" style="margin-top: 0">
+          <li><a href="/publications/">Publications</a></li>
+          <li><a href="/research/">Research</a></li>
+          <li><a href="/press/">Launches and press</a></li>
+          <li><a href="https://www.linkedin.com/in/vithursant" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</Base>

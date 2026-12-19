@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import { getPublications, inFileOrder, venueLabel } from '../lib';
+
+const areas = await inFileOrder('research');
+const publications = await getPublications();
+const MAX = 5;
+
+function related(topic: string | undefined, also: string[]) {
+  if (!topic) return [];
+  const direct = publications.filter((p) => p.data.topics.includes(topic));
+  const extra = publications.filter((p) => !direct.includes(p) && also.some((t) => p.data.topics.includes(t)));
+  // Prefer peer-reviewed and selected work, and skip earlier workshop versions.
+  return [...direct, ...extra].filter((p) => !p.data.note).slice(0, MAX);
+}
+---
+
+<Base
+  title="Research"
+  description="Research interests of Vithursan Thangarasa: efficient AI inference, speculative decoding, model compression, ML–hardware co-design and continual learning."
+>
+  <div class="wrap">
+    <header class="page-head">
+      <p class="label">Research</p>
+      <h1>Making models cheaper to run, without making them worse</h1>
+      <p class="lede">
+        My work sits where machine learning meets systems and hardware. The common thread is efficiency: getting the
+        same quality from less compute, memory, energy and time.
+      </p>
+    </header>
+
+    {
+      areas.map((area, i) => {
+        const papers = related(area.data.topic, area.data.also);
+        return (
+          <section class="band area" id={area.id} aria-labelledby={`${area.id}-title`}>
+            <p class="label" aria-hidden="true">{String(i + 1).padStart(2, '0')}</p>
+            <div class="band-body">
+              <h2 id={`${area.id}-title`}>{area.data.title}</h2>
+              <p class="area-body">{area.data.body}</p>
+              {papers.length > 0 && (
+                <>
+                  <ul class="related" aria-label={`Papers on ${area.data.title}`}>
+                    {papers.map((p) => (
+                      <li>
+                        <a href={`/publications/#${p.id}`}>{p.data.title}</a>
+                        <span class="meta">{p.data.type === 'preprint' ? 'arXiv' : p.data.venueShort} {p.data.year}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  {area.data.topic && (
+                    <a class="more" href={`/publications/?topic=${area.data.topic}`}>All papers on this topic</a>
+                  )}
+                </>
+              )}
+            </div>
+          </section>
+        );
+      })
+    }
+  </div>
+</Base>

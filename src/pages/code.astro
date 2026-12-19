@@ -1,0 +1,61 @@
+---
+import Base from '../layouts/Base.astro';
+import { getPublications, inFileOrder } from '../lib';
+
+const projects = await inFileOrder('projects');
+const publications = await getPublications();
+const areas = [...new Set(projects.map((p) => p.data.area))];
+const pubFor = (id?: string) => publications.find((p) => p.id === id);
+---
+
+<Base
+  title="Code"
+  description="Open-source research implementations and projects by Vithursan Thangarasa, including REAP, Sparse-IFT and RevBiFPN."
+>
+  <div class="wrap">
+    <header class="page-head">
+      <p class="label">Code</p>
+      <h1>Open-source projects and research implementations</h1>
+      <p class="lede">
+        Code released with papers, plus a few ports and tools. More on{' '}
+        <a href="https://github.com/vithursant" rel="noopener">GitHub</a>.
+      </p>
+    </header>
+
+    {
+      areas.map((area) => (
+        <section class="band" aria-labelledby={`area-${area}`}>
+          <h2 class="label" id={`area-${area}`}>{area}</h2>
+          <div class="band-body">
+            <ul class="projects">
+              {
+                projects
+                  .filter((p) => p.data.area === area)
+                  .map((p) => {
+                    const pub = pubFor(p.data.publication);
+                    return (
+                      <li class="project" id={p.id}>
+                        <h3>{p.data.name}</h3>
+                        <p>{p.data.description}</p>
+                        <div class="pub-foot">
+                          {p.data.repo && <a href={p.data.repo} rel="noopener">GitHub</a>}
+                          {p.data.docs && <a href={p.data.docs} rel="noopener">Documentation</a>}
+                          {pub && (
+                            <a href={`/publications/#${pub.id}`}>
+                              Paper ({pub.data.type === 'preprint' ? 'arXiv' : pub.data.venueShort} {pub.data.year})
+                            </a>
+                          )}
+                          {!pub && p.data.paper && <a href={p.data.paper} rel="noopener">Reference paper</a>}
+                          {p.data.highlights.length > 0 && <span class="pub-topics meta">{p.data.highlights.join(' · ')}</span>}
+                        </div>
+                      </li>
+                    );
+                  })
+              }
+            </ul>
+          </div>
+        </section>
+      ))
+    }
+  </div>
+</Base>

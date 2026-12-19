@@ -1,0 +1,21 @@
+# Education, newest first.
+- id: masc
+  degree: MASc, Engineering Systems and Computing
+  school: University of Guelph
+  logo: university-of-guelph
+  year: "2019"
+  details:
+    - "Specialization in machine learning and artificial intelligence."
+    - "Graduate researcher in the Machine Learning Research Group and at the Vector Institute."
+  advisor: Graham W. Taylor
+  advisorUrl: https://www.gwtaylor.ca/
+  thesis: Differentiable Hebbian Consolidation for Continual Lifelong Learning
+  thesisUrl: https://atrium.lib.uoguelph.ca/xmlui/handle/10214/17440
+
+- id: beng
+  degree: BEng (Honours, Co-op), Engineering Systems and Computing
+  school: University of Guelph
+  logo: university-of-guelph
+  year: ""               # TODO(confirm): graduation year
+  details:
+    - "Specialization in systems design and large-scale software development."

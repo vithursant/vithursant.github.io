@@ -1,0 +1,6 @@
+# Awards, honours and patents. Add entries as `- id`, `kind` (award | patent | service),
+# `title`, optional `detail`, `year` and `url`. The section is hidden while this list is empty.
+- id: patents
+  kind: patent
+  title: 10 patents in AI and machine learning
+  # TODO(confirm): add individual patent listings (title, number, url)
