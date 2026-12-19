@@ -44,6 +44,35 @@ export function dayLabel(iso: string, withYear = false): string {
   return date.toLocaleDateString('en-US', withYear ? { month: 'short', year: 'numeric', timeZone: 'UTC' } : { month: 'short', day: 'numeric', timeZone: 'UTC' });
 }
 
+/**
+ * Star and fork counts for a GitHub repository, read from the GitHub API at
+ * build time. Returns `fallback` when the URL is not a GitHub repository or
+ * the API cannot be reached (offline build, rate limit).
+ */
+export async function getRepoStats(
+  repoUrl: string | undefined,
+  fallback: { stars?: number; forks?: number } = {},
+): Promise<{ stars?: number; forks?: number }> {
+  const match = repoUrl?.match(/^https:\/\/github\.com\/([^/]+\/[^/]+?)\/?$/);
+  if (!match) return {};
+  try {
+    const headers: Record<string, string> = { Accept: 'application/vnd.github+json', 'User-Agent': 'site-build' };
+    const token = process.env.GITHUB_TOKEN;
+    if (token) headers.Authorization = `Bearer ${token}`;
+    const response = await fetch(`https://api.github.com/repos/${match[1]}`, { headers, signal: AbortSignal.timeout(8000) });
+    if (!response.ok) return fallback;
+    const data = await response.json();
+    return { stars: data.stargazers_count, forks: data.forks_count };
+  } catch {
+    return fallback;
+  }
+}
+
+/** "1 star", "218 stars" */
+export function plural(count: number, word: string): string {
+  return `${count.toLocaleString('en-US')} ${word}${count === 1 ? '' : 's'}`;
+}
+
 export function formatDate(date: Date): string {
   return date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 }

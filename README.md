@@ -149,6 +149,10 @@ $$
 - Put images in `public/images/`. The build writes a WebP copy next to each large image and serves that automatically.
 - Reading time, the RSS feed (`/feed.xml`) and the sitemap update on their own.
 
+## Projects on the Code page
+
+Projects live in `src/data/projects.yaml`. For any project whose `repo` is on GitHub, the build reads its current star and fork counts from GitHub, so the numbers refresh every time the site is deployed. The `stars` and `forks` values in the file are only a fallback for when GitHub can't be reached.
+
 ## Add a launch, article or talk
 
 The Press page is built from `src/data/press.yaml`. Entries are sorted by `date`, newest first.

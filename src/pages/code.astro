@@ -1,11 +1,18 @@
 ---
 import Base from '../layouts/Base.astro';
-import { getPublications, inFileOrder } from '../lib';
+import { getPublications, getRepoStats, inFileOrder, plural } from '../lib';
 
 const projects = await inFileOrder('projects');
 const publications = await getPublications();
 const areas = [...new Set(projects.map((p) => p.data.area))];
 const pubFor = (id?: string) => publications.find((p) => p.id === id);
+
+// Live GitHub counts, fetched once per build.
+const stats = new Map(
+  await Promise.all(
+    projects.map(async (p) => [p.id, await getRepoStats(p.data.repo, { stars: p.data.stars, forks: p.data.forks })] as const),
+  ),
+);
 ---
 
 <Base
@@ -33,6 +40,7 @@ const pubFor = (id?: string) => publications.find((p) => p.id === id);
                   .filter((p) => p.data.area === area)
                   .map((p) => {
                     const pub = pubFor(p.data.publication);
+                    const repo = stats.get(p.id) ?? {};
                     return (
                       <li class="project" id={p.id}>
                         <h3>{p.data.name}</h3>
@@ -47,6 +55,11 @@ const pubFor = (id?: string) => publications.find((p) => p.id === id);
                             </a>
                           )}
                           {!pub && p.data.paper && <a href={p.data.paper} rel="noopener">Reference paper</a>}
+                          {repo.stars !== undefined && repo.forks !== undefined && (
+                            <span class="meta repo-stats">
+                              {plural(repo.stars, 'star')} · {plural(repo.forks, 'fork')}
+                            </span>
+                          )}
                           {p.data.highlights.length > 0 && <span class="pub-topics meta">{p.data.highlights.join(' · ')}</span>}
                         </div>
                       </li>
