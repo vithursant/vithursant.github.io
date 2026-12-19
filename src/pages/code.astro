@@ -40,6 +40,7 @@ const pubFor = (id?: string) => publications.find((p) => p.id === id);
                         <div class="pub-foot">
                           {p.data.repo && <a href={p.data.repo} rel="noopener">GitHub</a>}
                           {p.data.docs && <a href={p.data.docs} rel="noopener">Documentation</a>}
+                          {p.data.post && <a href={p.data.post} rel="noopener">Blog post</a>}
                           {pub && (
                             <a href={`/publications/#${pub.id}`}>
                               Paper ({pub.data.type === 'preprint' ? 'arXiv' : pub.data.venueShort} {pub.data.year})

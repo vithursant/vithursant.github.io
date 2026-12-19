@@ -284,6 +284,7 @@
     arxiv: "https://arxiv.org/abs/2303.11525"
     code: "https://github.com/CerebrasResearch/Sparse-IFT"
     post: "https://www.cerebras.ai/blog/can-sparsity-make-ai-models-more-accurate"
+    docs: "https://training-api.cerebras.ai/en/rel-2.2.0/wsc/how_to_guides/sparsity.html"
   bibtex: |
     @inproceedings{thangarasa2024sparseift,
       title={Sparse-IFT: Sparse Iso-FLOP Transformations for Maximizing Training Efficiency},
@@ -362,6 +363,7 @@
     arxiv: "https://arxiv.org/abs/2303.10464"
     post: "https://www.cerebras.ai/blog/accelerating-large-gpt-training-with-sparse-pre-training-and-dense-fine-tuning"
     video: "https://www.youtube.com/watch?v=64kCDOC5weY"
+    docs: "https://training-api.cerebras.ai/en/rel-2.2.0/wsc/how_to_guides/sparsity.html"
   bibtex: |
     @inproceedings{thangarasa2023spdf,
       title={SPDF: Sparse Pre-training and Dense Fine-tuning for Large Language Models},
@@ -418,6 +420,7 @@
   links:
     arxiv: "https://arxiv.org/abs/2303.10464v1"
     poster: "https://drive.google.com/file/d/1NwLZmelQtYqxEXTBzsnMDLuzsussHF6v/view"
+    workshop: "https://www.youtube.com/watch?v=DAL5Mtb66Cg"
   bibtex: |
     @inproceedings{thangarasa2023spdfworkshop,
     title={SPDF: Sparse Pre-training and Dense Fine-tuning for Large Language Models},

@@ -59,9 +59,11 @@ export const LINK_LABELS: Record<string, string> = {
   paper: 'Paper',
   arxiv: 'arXiv',
   code: 'Code',
+  docs: 'Documentation',
   project: 'Project page',
   poster: 'Poster',
   slides: 'Slides',
   video: 'Video',
+  workshop: 'Workshop intro (video)',
   post: 'Blog post',
 };

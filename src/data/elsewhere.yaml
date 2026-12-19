@@ -16,6 +16,14 @@
   note: "With Alex Tsaptsinos, Ian Milton, Ganesh Venkatesh, Valavan Manohararajah, Nish Sinnadurai and Sean Lie."
   url: "https://www.cerebras.ai/blog/llama3.1-model-quality-evaluation-cerebras-groq-together-and-fireworks"
 
+- id: cerebras-sparsity-library
+  date: "2024-02-05"
+  title: "Sparsity Made Easy – Introducing the Cerebras PyTorch Sparsity Library"
+  outlet: Cerebras blog
+  note: "Published under Abhay Gupta’s byline. Introduces the sparsity library and builds on SPDF and Sparse-IFT."
+  url: "https://www.cerebras.ai/blog/sparsity-made-easy-introducing-the-cerebras-pytorch-sparsity-library"
+  publication: sparse-ift
+
 - id: cerebras-variable-spdf
   date: "2023-07-22"
   title: "Accelerating Large Language Model Training with Variable Sparse Pre-training and Dense Fine-tuning"

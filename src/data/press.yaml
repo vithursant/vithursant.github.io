@@ -4,32 +4,43 @@
 
 - id: gpt-5-6
   section: launch
-  date: "2026-08-27"
+  date: "2026-08-13"
   title: "OpenAI GPT-5.6 Sol Ultrafast on Cerebras"
   speed: "up to 750 tokens/s"
   note: "My team drove the inference ML optimizations behind its generation speed, up to 14× faster than standard processing."
   links:
-    - { label: "OpenAI post", url: "https://www.linkedin.com/posts/a-first-look-at-ultrafast-mode-gpt-56-sol-ugcPost-7493712952735272960-67WU/" }
-    - { label: "Cerebras post", url: "https://www.linkedin.com/posts/gpt-56-sol-ultrafast-runs-up-to-14x-faster-ugcPost-7493715059823505408-u4kL/" }
+    - { label: "OpenAI announcement", url: "https://openai.com/index/previewing-ultrafast/" }
+    - { label: "Cerebras press release", url: "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-powers-ultrafast-mode-openais-gpt-56-sol" }
+    - { label: "Unite.AI", url: "https://www.unite.ai/cerebras-runs-openais-gpt-5-6-sol-at-750-tokens-per-second-in-new-ultrafast-tier/" }
+    - { label: "OpenAI LinkedIn post", url: "https://www.linkedin.com/posts/a-first-look-at-ultrafast-mode-gpt-56-sol-ugcPost-7493712952735272960-67WU/" }
+    - { label: "Cerebras LinkedIn post", url: "https://www.linkedin.com/posts/gpt-56-sol-ultrafast-runs-up-to-14x-faster-ugcPost-7493715059823505408-u4kL/" }
     - { label: "My post", url: "https://www.linkedin.com/posts/vithursant_cerebras-openai-solultrafast-ugcPost-7498832182644252672-wx7O/" }
 
 - id: gpt-5-3-codex-spark
   section: launch
-  date: "2026-02-13"
+  date: "2026-02-12"
   title: "OpenAI GPT-5.3-Codex-Spark"
   speed: "more than 1,000 tokens/s"
   note: "The first release of the OpenAI and Cerebras partnership, powered by inference optimization techniques built by my team."
   links:
-    - { label: "Announcement by Sean Lie", url: "https://www.linkedin.com/posts/sean-lie-4a80097_today-we-launched-gpt53codexspark-this-share-7427914445848227840-SA-h/" }
+    - { label: "OpenAI announcement", url: "https://openai.com/index/introducing-gpt-5-3-codex-spark/" }
+    - { label: "The Register", url: "https://www.theregister.com/2026/02/12/openai_model_cerebras/" }
+    - { label: "Tom’s Hardware", url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-lauches-gpt-53-codes-spark-on-cerebras-chips" }
+    - { label: "InfoQ", url: "https://www.infoq.com/news/2026/03/open-ai-codex-spark/" }
+    - { label: "Sean Lie (LinkedIn)", url: "https://www.linkedin.com/posts/sean-lie-4a80097_today-we-launched-gpt53codexspark-this-share-7427914445848227840-SA-h/" }
 
 - id: swe-1-5
   section: launch
   date: "2025-10-29"
   title: "Cognition SWE-1.5 in Windsurf"
+  speed: "up to 950 tokens/s"
   note: "A custom draft model and other agentic optimizations from my team."
   links:
-    - { label: "SWE-1.5 announcement", url: "https://www.linkedin.com/posts/introducing-swe-15-our-fast-agent-model-share-7389433211732451328-HsA6/" }
-    - { label: "Cerebras on SWE-1.5", url: "https://www.linkedin.com/posts/today-cognition-released-swe-15-the-world-share-7389463380459192320-0NEc/" }
+    - { label: "Cognition blog", url: "https://cognition.ai/blog/swe-1-5" }
+    - { label: "Simon Willison", url: "https://simonwillison.net/2025/Oct/29/swe-15/" }
+    - { label: "Cerebras case study", url: "https://www.cerebras.ai/blog/case-study-cognition-x-cerebras" }
+    - { label: "Windsurf LinkedIn post", url: "https://www.linkedin.com/posts/introducing-swe-15-our-fast-agent-model-share-7389433211732451328-HsA6/" }
+    - { label: "Cerebras LinkedIn post", url: "https://www.linkedin.com/posts/today-cognition-released-swe-15-the-world-share-7389463380459192320-0NEc/" }
 
 - id: swe-grep
   section: launch
@@ -47,8 +58,12 @@
   title: "OpenAI gpt-oss-120B, live on launch day"
   speed: "about 3,000 tokens/s"
   links:
-    - { label: "Announcement", url: "https://www.linkedin.com/posts/openai-gpt-oss-120b-runs-at-3000-tokssec-ugcPost-7358552312941867008-eRp4/" }
-    - { label: "Comparison with Nvidia Blackwell", url: "https://www.linkedin.com/posts/how-does-cerebras-compare-to-nvidia-blackwell-share-7364711787872583682-MIwk/" }
+    - { label: "Cerebras blog", url: "https://www.cerebras.ai/blog/cerebras-launches-openai-s-gpt-oss-120b-at-a-blistering-3-000-tokens-sec" }
+    - { label: "SiliconANGLE", url: "https://siliconangle.com/2025/08/05/cerebras-delivers-blazing-speed-openais-new-open-model-3000-tokens-s/" }
+    - { label: "Simon Willison", url: "https://simonwillison.net/2025/Aug/5/gpt-oss/" }
+    - { label: "Cerebras benchmark post", url: "https://www.cerebras.ai/blog/blackwell-vs-cerebras" }
+    - { label: "Cerebras LinkedIn post", url: "https://www.linkedin.com/posts/openai-gpt-oss-120b-runs-at-3000-tokssec-ugcPost-7358552312941867008-eRp4/" }
+    - { label: "Blackwell comparison (LinkedIn)", url: "https://www.linkedin.com/posts/how-does-cerebras-compare-to-nvidia-blackwell-share-7364711787872583682-MIwk/" }
 
 - id: qwen3-coder-480b
   section: launch
@@ -86,8 +101,10 @@
   speed: "2,500 tokens/s"
   note: "Artificial Analysis independently measured 2,522 tokens/s, more than twice the Nvidia Blackwell result on the same model."
   links:
+    - { label: "Cerebras press release", url: "https://www.cerebras.ai/press-release/maverick" }
+    - { label: "Analytics India Magazine", url: "https://analyticsindiamag.com/ai-news-updates/we-smoked-nvidias-blackwell-says-cerebras/" }
+    - { label: "Cerebras LinkedIn post", url: "https://www.linkedin.com/posts/%F0%9D%97%96%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%AF%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%80-%F0%9D%97%9D%F0%9D%98%82%F0%9D%98%80%F0%9D%98%81-%F0%9D%97%95%F0%9D%97%B2%F0%9D%97%AE%F0%9D%98%81-%F0%9D%97%A1%F0%9D%97%A9%F0%9D%97%9C-ugcPost-7333524268359569409-40OQ/" }
     - { label: "My post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7333886077365063681/" }
-    - { label: "Cerebras announcement", url: "https://www.linkedin.com/posts/%F0%9D%97%96%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%AF%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%80-%F0%9D%97%9D%F0%9D%98%82%F0%9D%98%80%F0%9D%98%81-%F0%9D%97%95%F0%9D%97%B2%F0%9D%97%AE%F0%9D%98%81-%F0%9D%97%A1%F0%9D%97%A9%F0%9D%97%9C-ugcPost-7333524268359569409-40OQ/" }
 
 - id: qwen3-32b
   section: launch
@@ -169,8 +186,10 @@
   speed: "2,100 tokens/s"
   note: "With no loss in model quality."
   links:
+    - { label: "Cerebras press release", url: "https://www.cerebras.ai/press-release/cerebras-triples-its-industry-leading-inference-performance-setting-new-all-time-record" }
+    - { label: "Cerebras blog", url: "https://www.cerebras.ai/blog/cerebras-inference-3x-faster" }
+    - { label: "Artificial Analysis (LinkedIn)", url: "https://www.linkedin.com/posts/cerebras-has-launched-a-major-upgrade-and-share-7255238692364013568-HsdU/" }
     - { label: "My post", url: "https://www.linkedin.com/posts/vithursant_llm-inference-cerebras-share-7255233807656615936-6wry/" }
-    - { label: "Benchmark post", url: "https://www.linkedin.com/posts/cerebras-has-launched-a-major-upgrade-and-share-7255238692364013568-HsdU/" }
 
 - id: cerebras-inference-launch
   section: launch
@@ -185,6 +204,42 @@
     - { label: "SiliconANGLE", url: "https://siliconangle.com/2024/08/27/cerebras-systems-throws-down-gauntlet-to-nvidia-launch-of-worlds-fastest-ai-inference-service/" }
     - { label: "TechTarget", url: "https://www.techtarget.com/ai/news/366609279/Cerebras-inference-AI-tool-challenges-Nvidia-but-faces-hurdles" }
     - { label: "My post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7234300644113707011/" }
+
+- id: unite-gpt-5-6
+  section: coverage
+  date: "2026-08-13"
+  title: "Cerebras Runs OpenAI’s GPT-5.6 Sol at 750 Tokens Per Second in New Ultrafast Tier"
+  source: "Unite.AI"
+  note: "GPT-5.6 Sol Ultrafast."
+  links:
+    - { label: "Read", url: "https://www.unite.ai/cerebras-runs-openais-gpt-5-6-sol-at-750-tokens-per-second-in-new-ultrafast-tier/" }
+
+- id: infoq-codex-spark
+  section: coverage
+  date: "2026-03-02"
+  title: "OpenAI Codex-Spark Achieves Ultra-Fast Coding Speeds on Cerebras Hardware"
+  source: "InfoQ"
+  note: "GPT-5.3-Codex-Spark."
+  links:
+    - { label: "Read", url: "https://www.infoq.com/news/2026/03/open-ai-codex-spark/" }
+
+- id: toms-codex-spark
+  section: coverage
+  date: "2026-02-13"
+  title: "OpenAI launches GPT-5.3-Codex-Spark on Cerebras chips — marks AI giants first production deployment away from Nvidia"
+  source: "Tom’s Hardware"
+  note: "GPT-5.3-Codex-Spark."
+  links:
+    - { label: "Read", url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-lauches-gpt-53-codes-spark-on-cerebras-chips" }
+
+- id: register-codex-spark
+  section: coverage
+  date: "2026-02-12"
+  title: "OpenAI dishes out its first model on a plate of Cerebras silicon"
+  source: "The Register"
+  note: "GPT-5.3-Codex-Spark."
+  links:
+    - { label: "Read", url: "https://www.theregister.com/2026/02/12/openai_model_cerebras/" }
 
 - id: marktechpost-reap
   section: coverage
@@ -213,6 +268,15 @@
   links:
     - { label: "Read", url: "https://simonwillison.net/2025/Aug/5/gpt-oss/" }
 
+- id: siliconangle-gpt-oss
+  section: coverage
+  date: "2025-08-05"
+  title: "Cerebras delivers blazing speed for OpenAI’s new open-model with 3,000 tokens per second"
+  source: "SiliconANGLE"
+  note: "gpt-oss-120B on launch day."
+  links:
+    - { label: "Read", url: "https://siliconangle.com/2025/08/05/cerebras-delivers-blazing-speed-openais-new-open-model-3000-tokens-s/" }
+
 - id: techtarget-qwen3-235b
   section: coverage
   date: "2025-07-08"
@@ -221,6 +285,15 @@
   note: "The Qwen3 235B launch."
   links:
     - { label: "Read", url: "https://www.techtarget.com/ai/news/366627162/Cerebras-launches-Alibaba-model-forms-key-AI-partnerships" }
+
+- id: aim-maverick
+  section: coverage
+  date: "2025-05-28"
+  title: "We Smoked NVIDIA’s Blackwell, Says Cerebras"
+  source: "Analytics India Magazine"
+  note: "Llama 4 Maverick at 2,500 tokens/s."
+  links:
+    - { label: "Read", url: "https://analyticsindiamag.com/ai-news-updates/we-smoked-nvidias-blackwell-says-cerebras/" }
 
 - id: siliconangle-qwen3-32b
   section: coverage
@@ -293,6 +366,15 @@
   note: "The launch of Cerebras Inference."
   links:
     - { label: "Read", url: "https://siliconangle.com/2024/08/27/cerebras-systems-throws-down-gauntlet-to-nvidia-launch-of-worlds-fastest-ai-inference-service/" }
+
+- id: iclr-2023-snn-workshop
+  section: coverage
+  date: "2023-05-05"
+  title: "ICLR 2023 Workshop on Sparsity in Neural Networks: Introduction"
+  source: "Cerebras, video"
+  note: "Sean Lie’s opening remarks on sparsity research at Cerebras, at the workshop where the first version of SPDF was presented."
+  links:
+    - { label: "Watch", url: "https://www.youtube.com/watch?v=DAL5Mtb66Cg" }
 
 - id: strategic-ai-roadmap
   section: talk

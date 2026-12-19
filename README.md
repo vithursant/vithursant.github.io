@@ -71,7 +71,7 @@ Add an entry to `src/data/publications.yaml`. Order in the file does not matter;
   note: "Earlier version of the ICML 2027 paper."   # optional
   summary: "One sentence on what the paper does."   # optional
   links:
-    paper: "https://..."       # also: arxiv, code, project, poster, slides, video, post
+    paper: "https://..."       # also: arxiv, code, docs, project, poster, slides, video, workshop, post
   bibtex: |
     @inproceedings{key,
       title={...},

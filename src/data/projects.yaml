@@ -16,6 +16,15 @@
   publication: sparse-ift
   highlights: [PyTorch, dynamic sparsity]
 
+- id: cerebras-sparsity-library
+  name: Cerebras PyTorch Sparsity Library
+  area: Research
+  description: Cerebras’s PyTorch library for training models with weight sparsity, with static, GMP, SET and RigL algorithms. Its documentation points to SPDF and Sparse-IFT as related research.
+  docs: https://training-api.cerebras.ai/en/rel-2.2.0/wsc/how_to_guides/sparsity.html
+  post: https://www.cerebras.ai/blog/sparsity-made-easy-introducing-the-cerebras-pytorch-sparsity-library
+  publication: spdf
+  highlights: [PyTorch, sparse training]
+
 - id: revbifpn
   name: RevBiFPN
   area: Research

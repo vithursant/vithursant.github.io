@@ -106,6 +106,7 @@ const projects = defineCollection({
     description: z.string(),
     repo: z.string().optional(),
     docs: z.string().optional(),
+    post: z.string().optional(),
     paper: z.string().optional(),
     publication: z.string().optional(),
     highlights: z.array(z.string()).default([]),
