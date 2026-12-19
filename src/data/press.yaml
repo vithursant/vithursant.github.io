@@ -64,6 +64,8 @@
   title: "Qwen3 235B Thinking"
   speed: "1,700 tokens/s"
   links:
+    - { label: "Cerebras changelog", url: "https://inference-docs.cerebras.ai/support/change-log" }
+    - { label: "Qwen3 235B launch press release", url: "https://www.cerebras.ai/press-release/cerebras-launches-qwen3-235b-world-s-fastest-frontier-ai-model-with-full-131k-context-support" }
     - { label: "My post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7356801685798731776/" }
 
 - id: qwen3-235b-instruct
@@ -72,6 +74,9 @@
   title: "Qwen3 235B Instruct"
   speed: "1,400 tokens/s"
   links:
+    - { label: "Cerebras blog", url: "https://www.cerebras.ai/blog/qwen3-235b-2507-instruct-now-available-on-cerebras" }
+    - { label: "Qwen3 235B launch press release", url: "https://www.cerebras.ai/press-release/cerebras-launches-qwen3-235b-world-s-fastest-frontier-ai-model-with-full-131k-context-support" }
+    - { label: "TechTarget", url: "https://www.techtarget.com/ai/news/366627162/Cerebras-launches-Alibaba-model-forms-key-AI-partnerships" }
     - { label: "My post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7356073785944403969/" }
 
 - id: llama-4-maverick
@@ -90,6 +95,8 @@
   title: "Qwen3 32B"
   speed: "2,400 tokens/s"
   links:
+    - { label: "Cerebras blog", url: "https://www.cerebras.ai/blog/reasoning-in-one-second-try-qwen3-32b-on-cerebras" }
+    - { label: "SiliconANGLE", url: "https://siliconangle.com/2025/05/15/cerebras-systems-blazes-trail-ai-inference-powering-advanced-reasoning-real-time/" }
     - { label: "My post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7329574364415254529/" }
 
 - id: llama-4-scout
@@ -97,7 +104,11 @@
   date: "2025-04-10"
   title: "Llama 4 Scout"
   speed: "2,600 tokens/s"
+  note: "Later offered to developers through Meta’s Llama API."
   links:
+    - { label: "Cerebras press release", url: "https://www.cerebras.ai/press-release/llama4PR" }
+    - { label: "Meta and Cerebras announcement", url: "https://www.cerebras.ai/press-release/meta-collaborates-with-cerebras-to-drive-fast-inference-for-developers-in-new-llama-api" }
+    - { label: "VentureBeat", url: "https://venturebeat.com/ai/meta-unleashes-llama-api-running-18x-faster-than-openai-cerebras-partnership-delivers-2600-tokens-per-second/" }
     - { label: "My post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7316101353682935811/" }
 
 - id: deepseek-r1-distill
@@ -105,7 +116,11 @@
   date: "2025-03-24"
   title: "DeepSeek R1 Distill Llama 70B"
   speed: "1,800 tokens/s"
+  note: "Launched in January 2025 at more than 1,500 tokens/s and reached 1,800 by March."
   links:
+    - { label: "Cerebras press release", url: "https://www.cerebras.ai/press-release/cerebras-launches-worlds-fastest-deepseek-r1-distill-llama-70b-inference" }
+    - { label: "VentureBeat", url: "https://venturebeat.com/ai/cerebras-becomes-the-worlds-fastest-host-for-deepseek-r1-outpacing-nvidia-gpus-by-57x/" }
+    - { label: "TechRadar", url: "https://www.techradar.com/pro/deepseek-on-steroids-cerebras-embraces-controversial-chinese-chatgpt-rival-and-promises-57x-faster-inference-speeds" }
     - { label: "My post", url: "https://www.linkedin.com/posts/vithursant_cerebras-systems-recently-achieved-1800-share-7309749979210727424-yVoo/" }
 
 - id: llama-3-3-70b
@@ -113,7 +128,9 @@
   date: "2025-03-19"
   title: "Llama 3.3 70B"
   speed: "2,500 tokens/s"
+  note: "Cerebras later cited this as its record in the Llama 4 announcement."
   links:
+    - { label: "Cited in Cerebras press release", url: "https://www.cerebras.ai/press-release/llama4PR" }
     - { label: "My post", url: "https://www.linkedin.com/posts/vithursant_llms-machinelearning-inference-share-7308029499617513472-KFoG/" }
 
 - id: perplexity-sonar
@@ -123,6 +140,9 @@
   speed: "1,200 tokens/s"
   note: "Nearly ten times faster than Gemini 2.0 Flash."
   links:
+    - { label: "Cerebras press release", url: "https://www.cerebras.ai/press-release/cerebras-powers-perplexity-sonar-with-industrys-fastest-ai-inference" }
+    - { label: "VentureBeat", url: "https://venturebeat.com/ai/cerebras-perplexity-deal-targets-100b-search-market-with-ultra-fast-ai/" }
+    - { label: "The Decoder", url: "https://the-decoder.com/perplexity-ai-launches-new-ultra-fast-ai-search-model-sonar/" }
     - { label: "My post", url: "https://www.linkedin.com/posts/vithursant_perplexitys-sonar-powered-by-cerebras-systems-ugcPost-7295168377994588162-7bDI/" }
 
 - id: mistral-le-chat
@@ -140,6 +160,7 @@
   speed: "969 tokens/s"
   links:
     - { label: "Forbes", url: "https://www.forbes.com/sites/karlfreund/2024/11/18/cerebras-now-the-fastest-llm-inference-processor--its-not-even-close/" }
+    - { label: "TechRadar", url: "https://www.techradar.com/pro/nvidias-closest-rival-once-again-obliterates-cloud-giants-in-ai-performance" }
 
 - id: llama-3-1-70b
   section: launch
@@ -158,6 +179,11 @@
   speed: "450 to 1,850 tokens/s"
   note: "1,850 tokens/s on Llama 3.1 8B and 450 tokens/s on Llama 3.1 70B."
   links:
+    - { label: "Cerebras press release", url: "https://www.cerebras.ai/press-release/cerebras-launches-the-worlds-fastest-ai-inference" }
+    - { label: "Cerebras blog", url: "https://www.cerebras.ai/blog/introducing-cerebras-inference-ai-at-instant-speed" }
+    - { label: "The Register", url: "https://www.theregister.com/2024/08/27/cerebras_ai_inference/" }
+    - { label: "SiliconANGLE", url: "https://siliconangle.com/2024/08/27/cerebras-systems-throws-down-gauntlet-to-nvidia-launch-of-worlds-fastest-ai-inference-service/" }
+    - { label: "TechTarget", url: "https://www.techtarget.com/ai/news/366609279/Cerebras-inference-AI-tool-challenges-Nvidia-but-faces-hurdles" }
     - { label: "My post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7234300644113707011/" }
 
 - id: marktechpost-reap
@@ -187,6 +213,60 @@
   links:
     - { label: "Read", url: "https://simonwillison.net/2025/Aug/5/gpt-oss/" }
 
+- id: techtarget-qwen3-235b
+  section: coverage
+  date: "2025-07-08"
+  title: "Cerebras launches Alibaba model, forms key AI partnerships"
+  source: "TechTarget"
+  note: "The Qwen3 235B launch."
+  links:
+    - { label: "Read", url: "https://www.techtarget.com/ai/news/366627162/Cerebras-launches-Alibaba-model-forms-key-AI-partnerships" }
+
+- id: siliconangle-qwen3-32b
+  section: coverage
+  date: "2025-05-15"
+  title: "Cerebras Systems blazes a trail for AI inference, powering advanced reasoning in real time"
+  source: "SiliconANGLE"
+  note: "The Qwen3 32B launch."
+  links:
+    - { label: "Read", url: "https://siliconangle.com/2025/05/15/cerebras-systems-blazes-trail-ai-inference-powering-advanced-reasoning-real-time/" }
+
+- id: venturebeat-llama-api
+  section: coverage
+  date: "2025-04-29"
+  title: "Meta unleashes Llama API running 18x faster than OpenAI: Cerebras partnership delivers 2,600 tokens per second"
+  source: "VentureBeat"
+  note: "Llama 4 Scout on Cerebras, offered through Meta’s Llama API."
+  links:
+    - { label: "Read", url: "https://venturebeat.com/ai/meta-unleashes-llama-api-running-18x-faster-than-openai-cerebras-partnership-delivers-2600-tokens-per-second/" }
+
+- id: venturebeat-perplexity
+  section: coverage
+  date: "2025-02-11"
+  title: "Cerebras-Perplexity deal targets $100B search market with ultra-fast AI"
+  source: "VentureBeat"
+  note: "Perplexity Sonar at 1,200 tokens/s."
+  links:
+    - { label: "Read", url: "https://venturebeat.com/ai/cerebras-perplexity-deal-targets-100b-search-market-with-ultra-fast-ai/" }
+
+- id: venturebeat-deepseek
+  section: coverage
+  date: "2025-01-30"
+  title: "Cerebras becomes the world’s fastest host for DeepSeek R1, outpacing Nvidia GPUs by 57x"
+  source: "VentureBeat"
+  note: "DeepSeek R1 Distill Llama 70B."
+  links:
+    - { label: "Read", url: "https://venturebeat.com/ai/cerebras-becomes-the-worlds-fastest-host-for-deepseek-r1-outpacing-nvidia-gpus-by-57x/" }
+
+- id: techradar-405b
+  section: coverage
+  date: "2024-12-02"
+  title: "Nvidia’s closest rival once again obliterates cloud giants in AI performance"
+  source: "TechRadar"
+  note: "Llama 3.1 405B at 969 tokens/s."
+  links:
+    - { label: "Read", url: "https://www.techradar.com/pro/nvidias-closest-rival-once-again-obliterates-cloud-giants-in-ai-performance" }
+
 - id: forbes-405b
   section: coverage
   date: "2024-11-18"
@@ -195,6 +275,24 @@
   note: "Llama 3.1 405B at 969 tokens/s."
   links:
     - { label: "Read", url: "https://www.forbes.com/sites/karlfreund/2024/11/18/cerebras-now-the-fastest-llm-inference-processor--its-not-even-close/" }
+
+- id: register-inference-launch
+  section: coverage
+  date: "2024-08-27"
+  title: "Cerebras gives waferscale chips an inferencing twist"
+  source: "The Register"
+  note: "The launch of Cerebras Inference."
+  links:
+    - { label: "Read", url: "https://www.theregister.com/2024/08/27/cerebras_ai_inference/" }
+
+- id: siliconangle-inference-launch
+  section: coverage
+  date: "2024-08-27"
+  title: "Cerebras Systems throws down gauntlet to Nvidia with launch of ‘world’s fastest’ AI inference service"
+  source: "SiliconANGLE"
+  note: "The launch of Cerebras Inference."
+  links:
+    - { label: "Read", url: "https://siliconangle.com/2024/08/27/cerebras-systems-throws-down-gauntlet-to-nvidia-launch-of-worlds-fastest-ai-inference-service/" }
 
 - id: strategic-ai-roadmap
   section: talk
