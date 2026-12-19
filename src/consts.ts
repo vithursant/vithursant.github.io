@@ -12,7 +12,7 @@ export const SITE = {
     'Vithursan Thangarasa is co-founder and chief AI architect of Exstill. He works on efficient AI inference: speculative decoding, model compression and ML–hardware co-design.',
   url: 'https://vithursant.com',
   email: 'vithursan.thangarasa@gmail.com',
-  location: 'San Francisco Bay Area',
+  location: 'Toronto, Ontario',
   // Put your CV at public/cv.pdf and set this to '/cv.pdf' to show a download link.
   cvPdf: '',
   // Default social-card image (1200×630 works best).
